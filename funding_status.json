@@ -5,39 +5,39 @@
     "url": "https://www.ffa.de/einreich-sitzungstermine.html",
     "hint": "Jurybasierte Förderung, Produktionsförderung, Kinderfilm, Koproduktionsfonds",
     "hash": "9554c2a8740a3714",
-    "status": "CHANGED",
-    "checked_at": "2026-11-23T17:27:55.083210+00:00",
-    "prev_hash": "576120159557a3d7"
+    "status": "unchanged",
+    "checked_at": "2026-11-30T18:26:34.672520+00:00",
+    "prev_hash": "9554c2a8740a3714"
   },
   "fff_stoffe": {
     "institution": "FFF Bayern",
     "label": "Stoffentwicklung",
     "url": "https://www.fff-bayern.de/foerderbereiche/stoffentwicklung/",
     "hint": "Einreichfenster Langfilm & Serie",
-    "hash": "4e34c944c0b2773c",
+    "hash": "1d06189b77855de6",
     "status": "CHANGED",
-    "checked_at": "2026-11-23T17:27:59.842935+00:00",
-    "prev_hash": "2b96e80b62b39ced"
+    "checked_at": "2026-11-30T18:26:39.383673+00:00",
+    "prev_hash": "4e34c944c0b2773c"
   },
   "fff_produktion": {
     "institution": "FFF Bayern",
     "label": "Produktion Kinofilm",
     "url": "https://www.fff-bayern.de/foerderbereiche/produktion-kinofilm/",
     "hint": "Einreichfenster Produktion",
-    "hash": "00c3a20700e0d5a3",
+    "hash": "e35b184c40bf6d3e",
     "status": "CHANGED",
-    "checked_at": "2026-11-23T17:28:03.714405+00:00",
-    "prev_hash": "c17ae6e31a8f48ed"
+    "checked_at": "2026-11-30T18:26:43.381398+00:00",
+    "prev_hash": "00c3a20700e0d5a3"
   },
   "fff_international": {
     "institution": "FFF Bayern",
     "label": "Internationale Kinofilme & Serien",
     "url": "https://www.fff-bayern.de/foerderbereiche/internationale-kinofilme-und-serien/",
     "hint": "Jederzeit möglich",
-    "hash": "7afcf5b88864fe45",
+    "hash": "616f27fefc39ceba",
     "status": "CHANGED",
-    "checked_at": "2026-11-23T17:28:07.729500+00:00",
-    "prev_hash": "c766586c6df172fa"
+    "checked_at": "2026-11-30T18:26:47.468691+00:00",
+    "prev_hash": "7afcf5b88864fe45"
   },
   "nrw_termine": {
     "institution": "Filmstiftung NRW",
@@ -46,7 +46,7 @@
     "hint": "Produktion & Stoffentwicklung",
     "hash": "553f59f8c74b4d2a",
     "status": "unchanged",
-    "checked_at": "2026-11-23T17:28:13.784149+00:00",
+    "checked_at": "2026-11-30T18:26:53.429078+00:00",
     "prev_hash": "553f59f8c74b4d2a"
   },
   "moin_foerderung": {
@@ -55,9 +55,9 @@
     "url": "https://moin-filmfoerderung.de/foerderung",
     "hint": "NEST, High End, Director's Cut",
     "hash": "41eaa4952005cd80",
-    "status": "CHANGED",
-    "checked_at": "2026-11-23T17:28:19.006094+00:00",
-    "prev_hash": "e3b0c44298fc1c14"
+    "status": "unchanged",
+    "checked_at": "2026-11-30T18:26:57.956685+00:00",
+    "prev_hash": "41eaa4952005cd80"
   },
   "mfg_fristen": {
     "institution": "MFG BW",
@@ -65,9 +65,9 @@
     "url": "https://www.mfg.de/service/einreichfristen/",
     "hint": "Stoffentwicklung & Produktion",
     "hash": "e7f84cf2366059e9",
-    "status": "CHANGED",
-    "checked_at": "2026-11-23T17:28:23.642261+00:00",
-    "prev_hash": "c05b8423111f7cf0"
+    "status": "unchanged",
+    "checked_at": "2026-11-30T18:27:02.436744+00:00",
+    "prev_hash": "e7f84cf2366059e9"
   },
   "medienboard_film": {
     "institution": "Medienboard BB",
@@ -76,10 +76,10 @@
     "hint": "Stoff- & Projektentwicklung / Produktion",
     "hash": "e3b0c44298fc1c14",
     "status": "unchanged",
-    "checked_at": "2026-11-23T17:28:28.374303+00:00",
+    "checked_at": "2026-11-30T18:27:09.373207+00:00",
     "prev_hash": "e3b0c44298fc1c14"
   },
   "_meta": {
-    "last_full_check": "2026-11-23T17:28:31.374452+00:00"
+    "last_full_check": "2026-11-30T18:27:12.373372+00:00"
   }
 }
