@@ -6,7 +6,7 @@
     "hint": "Jurybasierte Förderung, Produktionsförderung, Kinderfilm, Koproduktionsfonds",
     "hash": "9554c2a8740a3714",
     "status": "unchanged",
-    "checked_at": "2026-11-30T18:26:34.672520+00:00",
+    "checked_at": "2026-12-07T18:31:42.762122+00:00",
     "prev_hash": "9554c2a8740a3714"
   },
   "fff_stoffe": {
@@ -15,9 +15,9 @@
     "url": "https://www.fff-bayern.de/foerderbereiche/stoffentwicklung/",
     "hint": "Einreichfenster Langfilm & Serie",
     "hash": "1d06189b77855de6",
-    "status": "CHANGED",
-    "checked_at": "2026-11-30T18:26:39.383673+00:00",
-    "prev_hash": "4e34c944c0b2773c"
+    "status": "unchanged",
+    "checked_at": "2026-12-07T18:31:47.977296+00:00",
+    "prev_hash": "1d06189b77855de6"
   },
   "fff_produktion": {
     "institution": "FFF Bayern",
@@ -25,9 +25,9 @@
     "url": "https://www.fff-bayern.de/foerderbereiche/produktion-kinofilm/",
     "hint": "Einreichfenster Produktion",
     "hash": "e35b184c40bf6d3e",
-    "status": "CHANGED",
-    "checked_at": "2026-11-30T18:26:43.381398+00:00",
-    "prev_hash": "00c3a20700e0d5a3"
+    "status": "unchanged",
+    "checked_at": "2026-12-07T18:31:51.978503+00:00",
+    "prev_hash": "e35b184c40bf6d3e"
   },
   "fff_international": {
     "institution": "FFF Bayern",
@@ -35,9 +35,9 @@
     "url": "https://www.fff-bayern.de/foerderbereiche/internationale-kinofilme-und-serien/",
     "hint": "Jederzeit möglich",
     "hash": "616f27fefc39ceba",
-    "status": "CHANGED",
-    "checked_at": "2026-11-30T18:26:47.468691+00:00",
-    "prev_hash": "7afcf5b88864fe45"
+    "status": "unchanged",
+    "checked_at": "2026-12-07T18:31:56.123448+00:00",
+    "prev_hash": "616f27fefc39ceba"
   },
   "nrw_termine": {
     "institution": "Filmstiftung NRW",
@@ -46,7 +46,7 @@
     "hint": "Produktion & Stoffentwicklung",
     "hash": "553f59f8c74b4d2a",
     "status": "unchanged",
-    "checked_at": "2026-11-30T18:26:53.429078+00:00",
+    "checked_at": "2026-12-07T18:32:02.852831+00:00",
     "prev_hash": "553f59f8c74b4d2a"
   },
   "moin_foerderung": {
@@ -56,7 +56,7 @@
     "hint": "NEST, High End, Director's Cut",
     "hash": "41eaa4952005cd80",
     "status": "unchanged",
-    "checked_at": "2026-11-30T18:26:57.956685+00:00",
+    "checked_at": "2026-12-07T18:32:08.437713+00:00",
     "prev_hash": "41eaa4952005cd80"
   },
   "mfg_fristen": {
@@ -66,7 +66,7 @@
     "hint": "Stoffentwicklung & Produktion",
     "hash": "e7f84cf2366059e9",
     "status": "unchanged",
-    "checked_at": "2026-11-30T18:27:02.436744+00:00",
+    "checked_at": "2026-12-07T18:32:13.234246+00:00",
     "prev_hash": "e7f84cf2366059e9"
   },
   "medienboard_film": {
@@ -76,10 +76,10 @@
     "hint": "Stoff- & Projektentwicklung / Produktion",
     "hash": "e3b0c44298fc1c14",
     "status": "unchanged",
-    "checked_at": "2026-11-30T18:27:09.373207+00:00",
+    "checked_at": "2026-12-07T18:32:18.333677+00:00",
     "prev_hash": "e3b0c44298fc1c14"
   },
   "_meta": {
-    "last_full_check": "2026-11-30T18:27:12.373372+00:00"
+    "last_full_check": "2026-12-07T18:32:21.333823+00:00"
   }
 }
