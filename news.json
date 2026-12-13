@@ -1,23 +1,482 @@
 {
-  "fetched_at": "2026-12-12T21:37:39.248555+00:00",
-  "count": 146,
+  "fetched_at": "2026-12-13T20:56:46.822778+00:00",
+  "count": 202,
   "articles": [
     {
-      "id": "003b811105",
-      "title": "Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74",
-      "link": "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/",
-      "pubDate": "Sat, 12 Dec 2026 21:23:21 +0000",
+      "id": "37b5838078",
+      "title": "Russell Brand’s Wife Denies ‘Offensive’ Claim That She’s His ‘Mouthpiece’ From Prison: ‘I’m a Person With Independent Thought’",
+      "link": "https://variety.com/2026/film/news/russell-brand-wife-mouthpiece-prison-1236973561/",
+      "pubDate": "Sun, 13 Dec 2026 20:52:57 +0000",
       "source": "Variety",
       "sourceId": "variety_film",
       "tab": "news"
     },
     {
-      "id": "1476caa7c1",
-      "title": "Rosie O’Donnell Returns To United States After Irish Interlude: “I’m Back And I’m Staying”",
-      "link": "https://deadline.com/2026/12/rosie-odonnell-new-york-ireland-1237248975/",
-      "pubDate": "Sat, 12 Dec 2026 21:08:20 +0000",
+      "id": "c468d5866a",
+      "title": "Bruce Campbell, William Shatner, Rob Lowe and More Remember Lee Majors: “The Man Earned His Stripes”",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/bruce-campbell-dead-tributes-reactions-1236775681/",
+      "pubDate": "Sun, 13 Dec 2026 20:34:36 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "51295a8ed6",
+      "title": "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
+      "link": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
+      "pubDate": "Sun, 13 Dec 2026 20:32:17 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "a59528c670",
+      "title": "Jean Smart Calls ‘The Family Stone’ Sequel a ‘Big Fat Love Fest’ As Production Wraps: ‘It’s Extraordinary’",
+      "link": "https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/",
+      "pubDate": "Sun, 13 Dec 2026 19:47:43 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "79249699ac",
+      "title": "How ‘Wild Horse Nine’ Captured ‘the Essence and Spirit’ of Rapa Nui, One of the World’s Most Isolated Islands",
+      "link": "https://variety.com/2026/film/global/wild-horse-nine-rapa-nui-1236973500/",
+      "pubDate": "Sun, 13 Dec 2026 19:13:37 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "8fcb446df9",
+      "title": "‘The Body’ Cast Confirms t.A.T.u. Song Was Changed Because Of ‘Heated Rivalry’: “We Were Still In The Heat Of Filming”",
+      "link": "https://deadline.com/2026/12/the-body-tatu-song-was-changed-because-heated-rivalry-1237249177/",
+      "pubDate": "Sun, 13 Dec 2026 19:03:52 +0000",
       "source": "Deadline TV",
       "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "028955bdd2",
+      "title": "JonBenét Ramsey’s Family Says No One ‘Ever Contacted Us’ About Netflix Series: ‘When We Asked to See It First, Netflix Said No’",
+      "link": "https://variety.com/2026/tv/news/jonbenet-ramsey-family-reacts-netflix-series-1236973522/",
+      "pubDate": "Sun, 13 Dec 2026 18:59:19 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "146595c0bf",
+      "title": "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci",
+      "link": "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/",
+      "pubDate": "Sun, 13 Dec 2026 18:49:17 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "6abb1c6176",
+      "title": "Jean Smart On Being “The Outsider” On ‘The Family Stone’ Sequel Set: “A Big Fat Love Fest”",
+      "link": "https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/",
+      "pubDate": "Sun, 13 Dec 2026 18:22:27 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "ea24afc4bc",
+      "title": "Why the Second Oscar Is Often Better Than the First",
+      "link": "https://www.hollywoodreporter.com/movies/movie-features/julianne-moore-second-timers-oscars-club-1236775223/",
+      "pubDate": "Sun, 13 Dec 2026 17:30:00 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "9fc5da1530",
+      "title": "Jesse Eisenberg’s ‘The Debut’ Bows To Best Limited Opening Of 2026 — Specialty Box Office",
+      "link": "https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119/",
+      "pubDate": "Sun, 13 Dec 2026 17:24:17 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "897a4977b3",
+      "title": "‘Zero A. D.: The Birth of Christ’ Delivers $14M for Angel’s First Box Office No. 1",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/",
+      "pubDate": "Sun, 13 Dec 2026 16:50:06 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "8bb1b81a16",
+      "title": "Lee Majors Dies: ‘The Six Million Dollar Man’ & ‘The Fall Guy’ Star Was 87",
+      "link": "https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099/",
+      "pubDate": "Sun, 13 Dec 2026 16:15:55 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "9f80eb5fca",
+      "title": "Box Office: ‘Zero A.D.: The Birth of Christ’ Topples ‘Hunger Games’ with $14 Million Debut, Extending Angel Studios’ Hot Streak",
+      "link": "https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/",
+      "pubDate": "Sun, 13 Dec 2026 16:01:54 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "c57e79c109",
+      "title": "Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026",
+      "link": "https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
+      "pubDate": "Sun, 13 Dec 2026 16:00:00 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "bd224bc643",
+      "title": "Universal Becomes First Studio to Cross $2B at 2026 Domestic Box Office",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/",
+      "pubDate": "Sun, 13 Dec 2026 16:00:00 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "730f6ade64",
+      "title": "Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut",
+      "link": "https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
+      "pubDate": "Sun, 13 Dec 2026 15:57:55 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "d551321c07",
+      "title": "Box Office: ‘The Debut’ Opens to $538,867 in Limited Release, Scoring A24’s Second Best Per-Screen Average",
+      "link": "https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143/",
+      "pubDate": "Sun, 13 Dec 2026 15:45:59 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "69522e69d8",
+      "title": "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/",
+      "pubDate": "Sun, 13 Dec 2026 14:46:30 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "8be2f7b972",
+      "title": "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87",
+      "link": "https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/",
+      "pubDate": "Sun, 13 Dec 2026 14:14:04 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "15401da3fd",
+      "title": "Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’",
+      "link": "https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/",
+      "pubDate": "Sun, 13 Dec 2026 14:00:00 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "8410f4f300",
+      "title": "Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/",
+      "pubDate": "Sun, 13 Dec 2026 13:23:45 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "f4670bafc3",
+      "title": "‘Amelie’ Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators",
+      "link": "https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/",
+      "pubDate": "Sun, 13 Dec 2026 12:42:26 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "b325c0f661",
+      "title": "Ex-Chefvermarkter von ORF und RTL Österreich: Walter Zinggl ist tot",
+      "link": "https://www.dwdl.de/nachrichten/108952/exchefvermarkter_von_orf_und_rtl_oesterreich_walter_zinggl_ist_tot/",
+      "pubDate": "Sun, 13 Dec 2026 12:30:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "d2f779f6fc",
+      "title": "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future",
+      "link": "https://deadline.com/2026/12/bbc-boss-rues-chaos-over-funding-ahead-of-crunch-week-1237249086/",
+      "pubDate": "Sun, 13 Dec 2026 11:19:05 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "a0bbae17fc",
+      "title": "J.K. Rowling Missing ‘Harry Potter’ Premiere For Family Reasons — Not Because Of Trans Rights Views: “There Was No Banishment!”",
+      "link": "https://deadline.com/2026/12/jk-rowling-missing-harry-potter-premiere-family-trans-1237249082/",
+      "pubDate": "Sun, 13 Dec 2026 09:18:53 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "5c59e912a4",
+      "title": "Hartnäckiger Störenfried: Wie Fabian Köster politische Risse sichtbar macht",
+      "link": "https://www.dwdl.de/bildschirmhelden2026/108901/hartnaeckiger_stoerenfried_wie_fabian_koester_politische_risse_sichtbar_macht/",
+      "pubDate": "Sun, 13 Dec 2026 09:42:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "f5c54bd577",
+      "title": "Disney TV trumpft mit \"Encanto\" auf, Nitro punktet mit Ostderby",
+      "link": "https://www.dwdl.de/zahlenzentrale/108951/disney_tv_trumpft_mit_encanto_auf_nitro_punktet_mit_ostderby/",
+      "pubDate": "Sun, 13 Dec 2026 09:37:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "bc11cf8b02",
+      "title": "\"Ein Herz für Kinder\" im Aufwind, ARD-Thriller klar vorn",
+      "link": "https://www.dwdl.de/zahlenzentrale/108950/ein_herz_fuer_kinder_im_aufwind_ardthriller_klar_vorn/",
+      "pubDate": "Sun, 13 Dec 2026 09:16:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "e851d92b83",
+      "title": "Raab-Show rutscht ab, \"Promi Tischtennis-WM\" enttäuscht",
+      "link": "https://www.dwdl.de/zahlenzentrale/108949/raabshow_rutscht_ab_promi_tischtenniswm_enttaeuscht/",
+      "pubDate": "Sun, 13 Dec 2026 08:54:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "a7199cc534",
+      "title": "Mick Jagger Joins Robert De Niro on ‘SNL’ for Virgin Mary Sketch",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/",
+      "pubDate": "Sun, 13 Dec 2026 06:25:48 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "ec400635fd",
+      "title": "‘SNL’ Pays Tribute To Stephen DeMaria, Show’s 50-Year Carpenter & Foreman",
+      "link": "https://deadline.com/2026/12/snl-pays-tribute-50-year-carpenter-foreman-stephen-demaria-1237249064/",
+      "pubDate": "Sun, 13 Dec 2026 06:24:41 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "63615876fa",
+      "title": "Colin Jost Loses “Weekend Update” Audience With Joke About Child Sex Toys: “Guys, It’s Christmas”",
+      "link": "https://deadline.com/2026/12/colin-jost-weekend-update-joke-child-sex-toys-1237249056/",
+      "pubDate": "Sun, 13 Dec 2026 06:08:23 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "87f3cf07d7",
+      "title": "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
+      "link": "https://variety.com/2026/tv/news/snl-weekend-update-benjamin-netanyahu-mockery-1236973317/",
+      "pubDate": "Sun, 13 Dec 2026 06:07:13 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "c1b6169f10",
+      "title": "Mick Jagger Dons Drag in Shock ‘SNL’ Cameo as the Virgin Mary’s Mother",
+      "link": "https://variety.com/2026/tv/news/mick-jagger-virgin-mary-mother-snl-christmas-sketch-1236973313/",
+      "pubDate": "Sun, 13 Dec 2026 06:02:44 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "daccc27cdd",
+      "title": "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch In Drag As Mary’s Bickering Mother",
+      "link": "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/",
+      "pubDate": "Sun, 13 Dec 2026 05:58:36 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "32b2eef0f1",
+      "title": "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’",
+      "link": "https://variety.com/2026/tv/news/robert-de-niro-snl-bash-trupm-destroying-this-country-1236973308/",
+      "pubDate": "Sun, 13 Dec 2026 05:27:26 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "7cec784657",
+      "title": "Robert De Niro Declares “Trump Is Destroying This Country” In Deadpan ‘SNL’ Talk Show Sketch",
+      "link": "https://deadline.com/2026/12/robert-de-niro-goes-method-taxi-driver-snl-opening-monologue-1237249026/",
+      "pubDate": "Sun, 13 Dec 2026 05:01:31 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "e9d8947c6a",
+      "title": "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/",
+      "pubDate": "Sun, 13 Dec 2026 04:58:50 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "e650f5875d",
+      "title": "‘SNL’ Host Robert De Niro Channels ‘Taxi Driver’ in Gonzo Opening Monologue",
+      "link": "https://variety.com/2026/tv/news/snl-robert-de-niro-taxi-driver-violent-opening-monologue-1236973300/",
+      "pubDate": "Sun, 13 Dec 2026 04:56:42 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "5eeb227aa9",
+      "title": "‘SNL’ Cold Open Sees Aziz Ansari’s Kash Patel, Colin Jost’s Pete Hegseth Make Fools of Themselves at White House Holiday Party",
+      "link": "https://variety.com/2026/tv/news/snl-cold-open-aziz-ansari-kash-patel-colin-jost-hegseth-1236973296/",
+      "pubDate": "Sun, 13 Dec 2026 04:55:21 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "dd648db3bc",
+      "title": "‘SNL’ Cold Open Reunites Aziz Ansari & Colin Jost For Trumpless Xmas Party",
+      "link": "https://deadline.com/2026/12/snl-aziz-ansari-colin-jost-reunion-cold-open-robert-de-niro-1237249022/",
+      "pubDate": "Sun, 13 Dec 2026 04:49:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "94a7f1ee18",
+      "title": "J.K. Rowling Says She’s Not Attending ‘Harry Potter’ HBO Premiere Due to “Family Stuff”",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/jk-rowling-not-attending-harry-potter-premiere-family-stuff-1236775504/",
+      "pubDate": "Sun, 13 Dec 2026 04:32:17 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "d37d7e0b73",
+      "title": "Jamie Newton, Former ‘Survivor’ Player, Dies at 45",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/jamie-newton-dead-survivor-guatemala-season-11-1236775499/",
+      "pubDate": "Sun, 13 Dec 2026 03:51:22 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "08f2a55742",
+      "title": "‘Yellowjackets’ Creators Used Theme Song To Symbolize Teen Natalie’s “Crash Course” With Her Adult Self",
+      "link": "https://deadline.com/2026/12/yellowjackets-creators-theme-song-natalie-crash-course-adult-self-1237249013/",
+      "pubDate": "Sun, 13 Dec 2026 03:20:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "ab8f089916",
+      "title": "JonBenét Ramsey’s Family Reacts To Netflix Series, Says She “Deserves Justice, Not Another Made-For-TV Movie”",
+      "link": "https://deadline.com/2026/12/jonbenet-ramsey-family-reacts-netflix-series-1237249008/",
+      "pubDate": "Sun, 13 Dec 2026 02:35:21 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "fa4da785c9",
+      "title": "Jamie Newton Dies: ‘Survivor: Guatemala’ Contestant Was 45",
+      "link": "https://deadline.com/2026/12/jamie-newton-dies-survivor-guatemala-1237249004/",
+      "pubDate": "Sun, 13 Dec 2026 02:02:15 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "8b4de8e71e",
+      "title": "‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story",
+      "link": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/",
+      "pubDate": "Sun, 13 Dec 2026 01:21:09 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "ace7a78d78",
+      "title": "‘You Deserve Each Other’ Author Says Rom-Com Is “Not A True Adaptation”: “Almost Everything Of Mine Was Erased”",
+      "link": "https://deadline.com/2026/12/you-deserve-each-other-author-not-true-adaptation-1237248990/",
+      "pubDate": "Sun, 13 Dec 2026 00:34:22 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "c11f339356",
+      "title": "Joe Carnahan Says AI Was “Invaluable” In Writing ‘Bad Boys 5’ In Less Than A Month, But Acknowledges “The Danger” Of AI",
+      "link": "https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/",
+      "pubDate": "Sun, 13 Dec 2026 00:18:58 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "3a632978c1",
+      "title": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
+      "link": "https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/",
+      "pubDate": "Sat, 12 Dec 2026 23:56:12 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "91ddc91a28",
+      "title": "Tribeca Lisboa Festival’s Francisco Pedro Balsemão Talks Promoting Film, Artistic Expression in a Polarized World",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/tribeca-lisboa-fest-co-founder-indie-filmmaking-polarized-world-1236775428/",
+      "pubDate": "Sat, 12 Dec 2026 22:26:05 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "a5eb639200",
+      "title": "‘Harry Potter’ Actor Dominic McLaughlin Says Daniel Radcliffe Told Him to “Be Nice to the Crew”",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/daniel-radcliffe-advice-new-harry-potter-dominic-mclaughlin-1236775430/",
+      "pubDate": "Sat, 12 Dec 2026 21:43:57 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
       "tab": "news"
     },
     {
@@ -30,15 +489,6 @@
       "tab": "news"
     },
     {
-      "id": "c13d66677d",
-      "title": "David Fincher Has Become the AI Whipping Boy. But Is ‘Cliff Booth’ Just a Scapegoat for People’s Fears?",
-      "link": "https://variety.com/2026/film/columns/david-fincher-is-now-the-ai-whipping-boy-1236969993/",
-      "pubDate": "Sat, 12 Dec 2026 20:16:39 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
       "id": "9174742e47",
       "title": "The Year ‘Alien’ Made Oscar Horror History",
       "link": "https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/",
@@ -48,30 +498,12 @@
       "tab": "news"
     },
     {
-      "id": "dcfb22dc0b",
-      "title": "James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’",
-      "link": "https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/",
-      "pubDate": "Sat, 12 Dec 2026 19:48:09 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
       "id": "c9d3387beb",
       "title": "Lamorne Morris on Voicing Garfield and ‘Spider-Noir’ Golden Globe Noms Following Cancellation: ‘The Love Is Still Pouring In’",
       "link": "https://variety.com/2026/tv/columns/lamorne-morris-garfield-spider-noir-golden-globe-noms-cancellation-1236972938/",
       "pubDate": "Sat, 12 Dec 2026 19:44:39 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "2b3730c0b5",
-      "title": "‘Today’ Show Intruder Who Confronted Craig Melvin Pleads Guilty To Hate Crime",
-      "link": "https://deadline.com/2026/12/andrew-truelove-today-show-intruder-craig-melvin-1237248964/",
-      "pubDate": "Sat, 12 Dec 2026 19:19:59 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
       "tab": "news"
     },
     {
@@ -102,15 +534,6 @@
       "tab": "news"
     },
     {
-      "id": "620c3fe29f",
-      "title": "Sebastian Stan Wanted to Be Called ‘Chris’ and ‘Americanize’ Himself ‘As Much as Possible’ After Moving to the U.S. as a Child: My Name ‘Felt Weird and Different’",
-      "link": "https://variety.com/2026/film/news/sebastian-stan-name-chris-americanize-moving-us-1236973132/",
-      "pubDate": "Sat, 12 Dec 2026 18:31:24 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
       "id": "dab03dda3a",
       "title": "How ‘The Lives of Others’ Turned A Story About East Germany’s Stasi Into Oscar Gold",
       "link": "https://www.hollywoodreporter.com/movies/movie-features/how-the-lives-of-others-oscars-gold-1236769981/",
@@ -124,9 +547,9 @@
       "title": "Cannes Winner ‘The Dreamed Adventure’ Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize",
       "link": "https://variety.com/2026/film/festivals/cannes-winner-dreamed-adventure-hainan-island-film-festival-1236973133/",
       "pubDate": "Sat, 12 Dec 2026 17:51:29 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
+      "source": "Variety Festivals",
+      "sourceId": "variety_fest",
+      "tab": "festivals"
     },
     {
       "id": "18ef9ab948",
@@ -156,24 +579,6 @@
       "tab": "news"
     },
     {
-      "id": "69b9b70a26",
-      "title": "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
-      "link": "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
-      "pubDate": "Sat, 12 Dec 2026 16:44:29 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "0a878f1277",
-      "title": "The Day I Saw the Real Frank Miller",
-      "link": "https://www.hollywoodreporter.com/movies/movie-features/frank-miller-remembered-spirit-1236775170/",
-      "pubDate": "Sat, 12 Dec 2026 16:15:00 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
       "id": "fb91c972eb",
       "title": "Where to Watch the 2026 Army-Navy Game Online",
       "link": "https://www.hollywoodreporter.com/tv/tv-news/watch-army-navy-game-2026-free-college-football-livestreams-1236775248/",
@@ -192,15 +597,6 @@
       "tab": "news"
     },
     {
-      "id": "177db3d60d",
-      "title": "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/al-leong-dead-die-hard-lethal-weapon-martial-artist-1236775363/",
-      "pubDate": "Sat, 12 Dec 2026 15:39:24 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
       "id": "fb22e11838",
       "title": "The Weekend Read: ‘Star Wars’ Cannes Plans, ‘Paper Tiger’s Family Ties, Deadline Disruptor Luke Davies, ‘Clarissa’s “Modernistic Cinema” & ‘Outposts’ On The West Bank",
       "link": "https://deadline.com/lists/the-weekend-read-star-wars-starfighter-paper-tiger-clarissa/",
@@ -210,40 +606,67 @@
       "tab": "news"
     },
     {
-      "id": "5c7c70eaf3",
-      "title": "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies",
-      "link": "https://variety.com/2026/film/features/john-leguizamo-jaafar-jackson-the-odyssey-michael-challenges-1236966241/",
-      "pubDate": "Sat, 12 Dec 2026 14:00:00 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
+      "id": "c1e5f754eb",
+      "title": "Rechte zu teuer: RTL zieht sich aus der Formel 1 zurück",
+      "link": "https://www.dwdl.de/nachrichten/108947/rechte_zu_teuer_rtl_zieht_sich_aus_der_formel_1_zurueck/",
+      "pubDate": "Sat, 12 Dec 2026 15:55:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
     },
     {
       "id": "99f93daa36",
       "title": "Ruben Ostlund on the Coldplay Kiss-Cam Clip, Gender Cliches and a Room Glued to Phones",
       "link": "https://variety.com/2026/film/festivals/ruben-ostlund-coldplay-kiss-cam-clip-gender-cliches-dilemmas-1236973085/",
       "pubDate": "Sat, 12 Dec 2026 12:40:30 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
+      "source": "Variety Festivals",
+      "sourceId": "variety_fest",
+      "tab": "festivals"
+    },
+    {
+      "id": "d83dcd1995",
+      "title": "2026 Deaths Photo Gallery: Hollywood & Media Obituaries",
+      "link": "https://deadline.com/gallery/2026-hollywood-media-deaths-photo-gallery-obituaries/",
+      "pubDate": "Sat, 12 Dec 2026 10:12:12 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
       "tab": "news"
     },
     {
-      "id": "49651576ee",
-      "title": "Emmanuel Marre’s ‘A Man of His Time,’ Marine Atlan’s ‘La Gradiva’ Win Louis Delluc Prizes",
-      "link": "https://variety.com/2026/film/global/emmanuel-marres-man-of-his-time-gradiva-louis-delluc-prizes-1236973083/",
-      "pubDate": "Sat, 12 Dec 2026 12:32:31 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
+      "id": "f8c0efbc90",
+      "title": "Die überraschendste Newcomerin des Jahres: Barbara Schöneberger",
+      "link": "https://www.dwdl.de/bildschirmhelden2026/108907/die_ueberraschendste_newcomerin_des_jahres_barbara_schoeneberger/",
+      "pubDate": "Sat, 12 Dec 2026 10:38:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
     },
     {
-      "id": "bea8cee377",
-      "title": "‘The Cable Guy’-Inspired Pilot Not Moving Forward At Hulu",
-      "link": "https://deadline.com/2026/12/the-cable-guy-pilot-hulu-dead-jake-johnson-damon-wayans-jr-1237248897/",
-      "pubDate": "Sat, 12 Dec 2026 08:41:09 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
+      "id": "69011f222c",
+      "title": "BR Fernsehen erzielt gute Quoten mit \"Sternstunden\"-Gala",
+      "link": "https://www.dwdl.de/zahlenzentrale/108946/br_fernsehen_erzielt_gute_quoten_mit_sternstundengala/",
+      "pubDate": "Sat, 12 Dec 2026 09:51:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "f4dc355f35",
+      "title": "Zwei Finals: \"The Voice\" enttäuscht, \"Landarztpraxis\" legt leicht zu",
+      "link": "https://www.dwdl.de/zahlenzentrale/108945/zwei_finals_the_voice_enttaeuscht_landarztpraxis_legt_leicht_zu/",
+      "pubDate": "Sat, 12 Dec 2026 09:26:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "5b3968ff6e",
+      "title": "Darts-WM beschert Sport1 schon an Tag eins Traum-Quoten",
+      "link": "https://www.dwdl.de/zahlenzentrale/108944/dartswm_beschert_sport1_schon_an_tag_eins_traumquoten/",
+      "pubDate": "Sat, 12 Dec 2026 08:49:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
     },
     {
       "id": "50cd061027",
@@ -255,22 +678,13 @@
       "tab": "festivals"
     },
     {
-      "id": "f9e30a3e04",
-      "title": "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
-      "link": "https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/",
-      "pubDate": "Sat, 12 Dec 2026 04:30:00 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "6cb3cd5b92",
-      "title": "Quentin Tarantino Says It’s Hard to Find “Real Men” to Cast in Modern Hollywood",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-real-men-cast-hollywood-1236775315/",
-      "pubDate": "Sat, 12 Dec 2026 04:29:22 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
+      "id": "054cf06a25",
+      "title": "Schulz vs. Botha – Wie das größte Box-Spektakel zum Desaster wurde",
+      "link": "https://www.dwdl.de/telegeschichten/108937/schulz_vs_botha__wie_das_groesste_boxspektakel_zum_desaster_wurde/",
+      "pubDate": "Sat, 12 Dec 2026 08:15:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
     },
     {
       "id": "fbf10f7e51",
@@ -288,24 +702,6 @@
       "pubDate": "Sat, 12 Dec 2026 03:29:26 +0000",
       "source": "Deadline",
       "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "cdb3a2a335",
-      "title": "Screenwriters Larry Karaszewski and Scott Alexander Recount a Brilliant Career in the ‘Anti-Biopic’ Business: ‘Because They’re True Stories, the Wilder, the Better’",
-      "link": "https://variety.com/2026/film/news/larry-karaszewski-scott-alexander-screenwriters-press-club-1236972935/",
-      "pubDate": "Sat, 12 Dec 2026 01:37:31 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "cfe2ecc3bf",
-      "title": "‘Family Ties’ Alum Meredith Baxter Missed NBC100 Because She “Became Ill”",
-      "link": "https://deadline.com/2026/12/family-ties-meredith-baxter-missed-nbc100-ill-1237248863/",
-      "pubDate": "Sat, 12 Dec 2026 01:36:53 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
       "tab": "news"
     },
     {
@@ -327,84 +723,12 @@
       "tab": "awards"
     },
     {
-      "id": "0cb44fdfa8",
-      "title": "Melanie Lynskey “Fought” ‘Yellowjackets’ Team On Kelly Clarkson Karaoke Song: “And I Lost”",
-      "link": "https://deadline.com/2026/12/melanie-lynskey-fought-yellowjackets-kelly-clarkson-karaoke-1237248829/",
-      "pubDate": "Sat, 12 Dec 2026 00:09:41 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "108ded91c0",
-      "title": "Devon Sawa, Rico Nasty Join ‘Gasoline’ From ‘SLC Punk!’ Director James Merendino (Exclusive)",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/devon-sawa-rico-nasty-gasoline-weezer-fishbone-merendino-1236775205/",
-      "pubDate": "Fri, 11 Dec 2026 23:47:11 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
       "id": "aefd7acc35",
       "title": "‘The Dog Stars’: Read The Screenplay That Got Ridley Scott And Mark L. Smith On The Same Page",
       "link": "https://deadline.com/2026/12/the-dog-stars-script-read-the-screenplay-mark-l-smith-1237246416/",
       "pubDate": "Fri, 11 Dec 2026 23:30:00 +0000",
       "source": "Deadline",
       "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "b45140a401",
-      "title": "‘Musk’ Director Alex Gibney On Elon’s Attempt To Deny He Was Ever MAGA: “He’s A Shape Shifter, He’s A Trickster”",
-      "link": "https://deadline.com/2026/12/musk-documentary-director-alex-gibney-interview-1237248754/",
-      "pubDate": "Fri, 11 Dec 2026 22:47:36 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "f9fa2af76e",
-      "title": "‘Percy Jackson’ Season 3 Finale: Ming-Na Wen’s Hera Plays Politics on Olympus",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/percy-jackson-season-3-finale-ming-na-wen-hera-1236775097/",
-      "pubDate": "Fri, 11 Dec 2026 22:44:38 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "d421248ba0",
-      "title": "David Harbour On Reuniting With Kristen Bell In ‘Violent Night 2’ After They Were “Broadway Kids Together”",
-      "link": "https://deadline.com/2026/12/david-harbour-kristen-bell-violent-night-2-broadway-kids-1237248756/",
-      "pubDate": "Fri, 11 Dec 2026 22:32:46 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "edf70659ff",
-      "title": "Charlie Cox Says Potential Daredevil Recasting “Doesn’t Worry Me”",
-      "link": "https://deadline.com/2026/12/charlie-cox-potential-daredevil-recasting-doesnt-worry-me-1237248739/",
-      "pubDate": "Fri, 11 Dec 2026 22:12:40 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "28db068800",
-      "title": "‘The Price Is Right’ EP John Quinn Teases Sunday’s Live Show, Promises Plinko Will Make An Appearance",
-      "link": "https://deadline.com/2026/12/the-price-is-right-live-show-what-to-expect-1237248558/",
-      "pubDate": "Fri, 11 Dec 2026 22:00:00 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "ae6a61249b",
-      "title": "John Higgins Quit ‘SNL’ and Went Straight to His ‘Bad Day’ Callback … in Tears",
-      "link": "https://www.hollywoodreporter.com/movies/movie-features/john-higgins-netflix-bad-day-audition-1236774313/",
-      "pubDate": "Fri, 11 Dec 2026 21:53:57 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
       "tab": "news"
     },
     {
@@ -417,48 +741,12 @@
       "tab": "news"
     },
     {
-      "id": "f6f6b32f16",
-      "title": "‘Percy Jackson And The Olympians’ Season 3 Finale Mid-Credit Scene Teases Twist On ‘Battle Of The Labyrinth’",
-      "link": "https://deadline.com/2026/12/percy-jackson-and-the-olympians-season-3-post-credit-scene-1237248568/",
-      "pubDate": "Fri, 11 Dec 2026 21:30:00 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "d3d3f81d0b",
-      "title": "‘Today’ Intruder Who Lunged at Craig Melvin and Called Him a Racial Slur Pleads Guilty to Hate Crime, Faces Jail Time",
-      "link": "https://variety.com/2026/tv/news/craig-melvin-today-show-attacker-guilty-hate-crime-1236972756/",
-      "pubDate": "Fri, 11 Dec 2026 21:05:59 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "97994c932a",
-      "title": "‘The Debut’, ‘Ink’, George Michael Concert Film Lead Indie-Fueled Weekend Ahead Of “Dunesday” – Specialty Preview",
-      "link": "https://deadline.com/2026/12/indie-films-opening-the-debut-ink-george-michael-faith-tour-1237248525/",
-      "pubDate": "Fri, 11 Dec 2026 21:00:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
       "id": "72ae794219",
       "title": "2027 Oscar Predictions: Who Will Win at the Academy Awards?",
       "link": "https://www.indiewire.com/lists/2027-oscar-predictions-academy-awards/",
       "pubDate": "Fri, 11 Dec 2026 21:00:00 +0000",
       "source": "IndieWire",
       "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "4368d54dd3",
-      "title": "Anthropic’s Dario Amodei On ‘SNL’s Jane Wickline Impersonation: “If You’re A Public Figure, You’re Fair Game”",
-      "link": "https://deadline.com/2026/12/anthropic-dario-amodei-snl-jane-wickline-impersonation-1237248651/",
-      "pubDate": "Fri, 11 Dec 2026 20:57:53 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
       "tab": "news"
     },
     {
@@ -489,15 +777,6 @@
       "tab": "news"
     },
     {
-      "id": "237e50471f",
-      "title": "‘Family Ties’ Reunion: Meredith Baxter Was Absent From ‘NBC100’ Due to ‘Illness’",
-      "link": "https://variety.com/2026/tv/news/why-meredith-baxter-wasnt-in-family-ties-reunion-nbc100-1236972773/",
-      "pubDate": "Fri, 11 Dec 2026 20:15:31 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
       "id": "84b679aaab",
       "title": "Lily Tomlin and George Schlatter on the Legacy of ‘Laugh-In,’ ‘SNL,’ and Donald Trump",
       "link": "https://www.indiewire.com/features/interviews/lily-tomlin-george-schlatter-laugh-in-snl-donald-trump-1235235821/",
@@ -516,76 +795,13 @@
       "tab": "news"
     },
     {
-      "id": "a70bba99f6",
-      "title": "Why Meredith Baxter Was Missing From ‘Family Ties’ Reunion at ‘NBC100’",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/why-meredith-baxter-missed-family-ties-reunion-nbc100-1236775018/",
-      "pubDate": "Fri, 11 Dec 2026 19:51:52 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "02aa61d494",
-      "title": "‘Paper Tiger’: Read The Screenplay By James Gray That Unravels The American Dream",
-      "link": "https://deadline.com/2026/12/paper-tiger-script-james-gray-read-the-screenplay-1237247406/",
-      "pubDate": "Fri, 11 Dec 2026 19:45:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "b155979523",
-      "title": "‘Perfect Couple’ Season 2 Not Moving Forward at Netflix",
-      "link": "https://variety.com/2026/tv/news/perfect-couple-season-2-scrapped-netflix-1236972750/",
-      "pubDate": "Fri, 11 Dec 2026 19:43:17 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "00f7d71329",
-      "title": "Rideback Rise Unveils 2027 Fellows (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/news/rideback-rise-2027-fellows-1236972011/",
-      "pubDate": "Fri, 11 Dec 2026 19:30:00 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "bf5b5e0b44",
-      "title": "Hollywood Tax Credit Backers Look to 2027 as Time Runs Out on Lame Duck Session",
-      "link": "https://variety.com/2026/film/news/hollywood-tax-credit-2027-lame-duck-congress-1236972646/",
-      "pubDate": "Fri, 11 Dec 2026 19:27:09 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "e815f9b930",
-      "title": "‘The Perfect Couple’: Netflix Scraps Plans For Season 2 Of Mystery Series",
-      "link": "https://deadline.com/2026/12/the-perfect-couple-season-2-dead-netflix-1237247012/",
-      "pubDate": "Fri, 11 Dec 2026 19:22:36 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "2c10526d78",
-      "title": "‘Percy Jackson And The Olympians’ Soundtrack Through The Seasons So Far",
-      "link": "https://deadline.com/lists/percy-jackson-show-soundtrack-songs-all-seasons/",
-      "pubDate": "Fri, 11 Dec 2026 19:20:00 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "0da70b58c1",
-      "title": "AnnaSophia Robb & Jonah Hauer-King To Topline Netflix Rom-Com ‘Accidentally In Love’",
-      "link": "https://deadline.com/2026/12/annasophia-robb-jonah-hauer-king-accidentally-in-love-1237247518/",
-      "pubDate": "Fri, 11 Dec 2026 19:00:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
+      "id": "d174264eed",
+      "title": "Netflix schnappt sich US-Rechte an Fußball-WMs 2030 und 2034",
+      "link": "https://www.dwdl.de/nachrichten/108943/netflix_schnappt_sich_usrechte_an_fussballwms_2030_und_2034/",
+      "pubDate": "Fri, 11 Dec 2026 20:15:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
     },
     {
       "id": "b6e3913f31",
@@ -594,15 +810,6 @@
       "pubDate": "Fri, 11 Dec 2026 18:57:30 +0000",
       "source": "IndieWire",
       "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "1fa5b464cc",
-      "title": "‘The Angry Birds Movie 3’ Red Carpet Photos: Walker Scobell Joined By His ‘Percy Jackson’ Family, Emma Myers, Rachel Bloom & More",
-      "link": "https://deadline.com/gallery/the-angry-birds-movie-3-red-carpet-photos-paramount/",
-      "pubDate": "Fri, 11 Dec 2026 18:45:18 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
       "tab": "news"
     },
     {
@@ -628,18 +835,18 @@
       "title": "2027 Producers Guild Awards’ Children’s, Sports and Shortform Nominees Revealed",
       "link": "https://www.hollywoodreporter.com/tv/tv-news/2027-producers-guild-awards-childrens-sports-shortform-nominees-1236774938/",
       "pubDate": "Fri, 11 Dec 2026 18:01:13 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
+      "source": "THR Awards",
+      "sourceId": "thr_awards",
+      "tab": "awards"
     },
     {
       "id": "7ca6e291cf",
       "title": "‘Percy Jackson and the Olympians,’ ‘Camp Snoopy,’ ‘Tyson,’ ‘Desi Lydic Foxsplains’ Among PGA Nominees in Sports, Children’s and Short-Form",
       "link": "https://variety.com/2026/tv/news/producers-guild-nominees-sports-childrens-short-form-2027-1236972575/",
       "pubDate": "Fri, 11 Dec 2026 18:00:00 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
+      "source": "Variety Contenders",
+      "sourceId": "variety_cont",
+      "tab": "awards"
     },
     {
       "id": "a6b30590de",
@@ -660,15 +867,6 @@
       "tab": "industry"
     },
     {
-      "id": "236596dd91",
-      "title": "J.K. Rowling Won’t Attend HBO’s ‘Harry Potter’ Premiere Amid Controversy",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-hbo-harry-potter-premiere-1236774876/",
-      "pubDate": "Fri, 11 Dec 2026 17:17:59 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
       "id": "a3a0f93905",
       "title": "Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film",
       "link": "https://www.hollywoodreporter.com/movies/movie-features/reimagining-marilyn-monroe-maggie-gyllenhaal-1236766658/",
@@ -687,6 +885,15 @@
       "tab": "festivals"
     },
     {
+      "id": "a3e44df614",
+      "title": "HR-Intendant sieht weiter \"herausfordernde finanziellen Lage\"",
+      "link": "https://www.dwdl.de/nachrichten/108940/hrintendant_sieht_weiter_herausfordernde_finanziellen_lage/",
+      "pubDate": "Fri, 11 Dec 2026 17:27:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
       "id": "d926397921",
       "title": "Fall Festival Movies Sold: Derek Jarman Doc ‘Queer Edward II’ Lands at Janus",
       "link": "https://www.indiewire.com/news/festivals/fall-festival-movies-sold-so-far-babies-ink-elsinore-1235213179/",
@@ -696,31 +903,58 @@
       "tab": "news"
     },
     {
-      "id": "8d5c7fa5c1",
-      "title": "‘Bunker’ Review: A Tech Billionaire Asks Javier Bardem to Build a Doomsday Ark in Florian Zeller’s Heavy-Handed Social Thriller",
-      "link": "https://www.indiewire.com/criticism/movies/bunker-review-javier-bardem-penelope-cruz-1235215377/",
-      "pubDate": "Fri, 11 Dec 2026 16:00:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "fb1e3a5635",
-      "title": "Lucien Laviscount Felt Destined for Alfie in ‘Emily in Paris.’ Now He’s Deciding What’s Next",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/lucien-laviscount-emily-in-paris-s6-tyler-perry-interview-1236772340/",
-      "pubDate": "Fri, 11 Dec 2026 15:45:00 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
       "id": "2cbcdb1f06",
       "title": "Majority of Americans Have Negative Views About AI in Arts and Entertainment",
       "link": "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/",
       "pubDate": "Fri, 11 Dec 2026 15:43:11 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
+      "source": "IndieWire TV",
+      "sourceId": "indiewire_tv",
       "tab": "news"
+    },
+    {
+      "id": "2cfe2c2b42",
+      "title": "Anja Miller soll neue Programmdirektorin Kultur im BR werden",
+      "link": "https://www.dwdl.de/nachrichten/108939/anja_miller_soll_neue_programmdirektorin_kultur_im_br_werden/",
+      "pubDate": "Fri, 11 Dec 2026 16:33:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "91ba74f2fc",
+      "title": "Die mit Florian Schroeder, dem Kanzler und zweimal Rabe",
+      "link": "https://www.dwdl.de/meinungen/108934/die_mit_florian_schroeder_dem_kanzler_und_zweimal_rabe/",
+      "pubDate": "Fri, 11 Dec 2026 16:30:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "a6f2c649a9",
+      "title": "MedienInvestVG: Koalition sieht Durchbruch, Produzenten skeptisch",
+      "link": "https://www.dwdl.de/nachrichten/108938/medieninvestvg_koalition_sieht_durchbruch_produzenten_skeptisch/",
+      "pubDate": "Fri, 11 Dec 2026 15:58:00 +0100",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
+      "tab": "german"
+    },
+    {
+      "id": "2964af20cd",
+      "title": "Union und SPD finden Kompromiss bei Investitionsverpflichtung",
+      "link": "https://www.dwdl.de/nachrichten/108936/union_und_spd_finden_kompromiss_bei_investitionsverpflichtung/",
+      "pubDate": "Fri, 11 Dec 2026 15:40:00 +0100",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
+      "tab": "german"
+    },
+    {
+      "id": "210d6b35b5",
+      "title": "Christiane Fritz und Oliver Ziolkowski sprechen für die ARD",
+      "link": "https://www.dwdl.de/nachrichten/108935/christiane_fritz_und_oliver_ziolkowski_sprechen_fuer_die_ard/",
+      "pubDate": "Fri, 11 Dec 2026 15:21:00 +0100",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
+      "tab": "german"
     },
     {
       "id": "47d8c04841",
@@ -730,15 +964,6 @@
       "source": "Screen Daily",
       "sourceId": "screen_main",
       "tab": "industry"
-    },
-    {
-      "id": "85969caa18",
-      "title": "The Best TV Performances of 2026",
-      "link": "https://www.hollywoodreporter.com/lists/best-tv-performances-2026/",
-      "pubDate": "Fri, 11 Dec 2026 14:15:00 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
     },
     {
       "id": "ed62374499",
@@ -759,13 +984,40 @@
       "tab": "awards"
     },
     {
-      "id": "1f4991bbba",
-      "title": "Kurdistan Film Commission Seeks International Creator to Lead First Premium Kurdish Drama Series",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/kurdistan-series-initiative-launch-original-ip-global-market-1236771898/",
-      "pubDate": "Fri, 11 Dec 2026 13:15:00 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
+      "id": "53b810071b",
+      "title": "Das ZDF muss 2027 rund 60 Millionen Euro einsparen",
+      "link": "https://www.dwdl.de/nachrichten/108933/das_zdf_muss_2027_rund_60_millionen_euro_einsparen/",
+      "pubDate": "Fri, 11 Dec 2026 12:55:00 +0100",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
+      "tab": "german"
+    },
+    {
+      "id": "f1635ee03f",
+      "title": "GWB-Novelle: Viel Zustimmung, aber auch Kritik vom VAUNET",
+      "link": "https://www.dwdl.de/nachrichten/108931/gwbnovelle_viel_zustimmung_aber_auch_kritik_vom_vaunet/",
+      "pubDate": "Fri, 11 Dec 2026 11:28:00 +0100",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
+      "tab": "german"
+    },
+    {
+      "id": "893cb70013",
+      "title": "Mit Flow gegen den Strom: Rüdiger Wolf, der Weitsichtige",
+      "link": "https://www.dwdl.de/bildschirmhelden2026/108930/mit_flow_gegen_den_strom_ruediger_wolf_der_weitsichtige/",
+      "pubDate": "Fri, 11 Dec 2026 11:06:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
+    },
+    {
+      "id": "11e3dd051a",
+      "title": "Goldener Günter: Was waren Peinlichkeiten des Medienjahres 2026?",
+      "link": "https://www.dwdl.de/nachrichten/108902/goldener_guenter_was_waren_peinlichkeiten_des_medienjahres_2026/",
+      "pubDate": "Fri, 11 Dec 2026 08:07:00 +0100",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
+      "tab": "german"
     },
     {
       "id": "646926bd6e",
@@ -813,15 +1065,6 @@
       "tab": "awards"
     },
     {
-      "id": "cac234b2b1",
-      "title": "‘Parks and Recreation’s’ Jim O’Heir, David Dastmalchian, Jonathan Silverman Back Holocaust Survivor Short ‘Watching Walter’ (Exclusive)",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/jim-oheir-david-dastmalchian-eps-holocaust-survivor-short-1236774067/",
-      "pubDate": "Thu, 10 Dec 2026 20:38:08 +0000",
-      "source": "THR Awards",
-      "sourceId": "thr_awards",
-      "tab": "awards"
-    },
-    {
       "id": "bcc3bac2ed",
       "title": "How Screenwriter Ed Solomon Found His Ideal Collaborator in Steven Soderbergh",
       "link": "https://www.indiewire.com/awards/consider-this/ed-solomon-christophers-script-collaborating-soderbergh-1235234340/",
@@ -829,6 +1072,15 @@
       "source": "IndieWire Awards",
       "sourceId": "indiewire_awards",
       "tab": "awards"
+    },
+    {
+      "id": "37e4833ad5",
+      "title": "Joko & Klaas kündigen Comeback von \"Aushalten: Nicht Lachen\" an",
+      "link": "https://www.dwdl.de/nachrichten/108926/joko__klaas_kuendigen_comeback_von_aushalten_nicht_lachen_an/",
+      "pubDate": "Thu, 10 Dec 2026 21:01:00 +0100",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
+      "tab": "german"
     },
     {
       "id": "efd8727f79",
@@ -894,6 +1146,33 @@
       "tab": "industry"
     },
     {
+      "id": "c0fbd7fd70",
+      "title": "\"Axt an den Rundfunk legen\": DJV kritisiert AfD-Pläne",
+      "link": "https://www.dwdl.de/nachrichten/108925/axt_an_den_rundfunk_legen_djv_kritisiert_afdplaene/",
+      "pubDate": "Thu, 10 Dec 2026 16:36:00 +0100",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
+      "tab": "german"
+    },
+    {
+      "id": "0bc6f0a319",
+      "title": "Eun-Ky Park bei Disney: Keine Angst vor dem Risiko",
+      "link": "https://www.dwdl.de/bildschirmhelden2026/108903/eunky_park_bei_disney_keine_angst_vor_dem_risiko/",
+      "pubDate": "Thu, 10 Dec 2026 16:05:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
+    },
+    {
+      "id": "69fac61de8",
+      "title": "ARD und ZDF teilen weitere Spiele der Handball-EM auf",
+      "link": "https://www.dwdl.de/nachrichten/108924/ard_und_zdf_teilen_weitere_spiele_der_handballem_auf/",
+      "pubDate": "Thu, 10 Dec 2026 15:06:00 +0100",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
+      "tab": "german"
+    },
+    {
       "id": "3ae0b88e2c",
       "title": "Will Bifa wins deliver a Bafta boost? Plus, the films heating up the US races - The Screen Podcast",
       "link": "https://www.screendaily.com/news/will-bifa-wins-deliver-a-bafta-boost-plus-the-films-heating-up-the-us-races-the-screen-podcast/5223192.article",
@@ -901,6 +1180,15 @@
       "source": "Screen Daily",
       "sourceId": "screen_main",
       "tab": "industry"
+    },
+    {
+      "id": "09133adbf3",
+      "title": "Schauspiel-Nominierungen: \"Olivia\" unterstreicht Favoritenrolle",
+      "link": "https://www.dwdl.de/nachrichten/108922/schauspielnominierungen_olivia_unterstreicht_favoritenrolle/",
+      "pubDate": "Thu, 10 Dec 2026 12:12:00 +0100",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
+      "tab": "german"
     },
     {
       "id": "5f8db52cc2",
@@ -919,6 +1207,15 @@
       "source": "IndieWire TV",
       "sourceId": "indiewire_tv",
       "tab": "news"
+    },
+    {
+      "id": "89910a08ee",
+      "title": "\"Nutzer werden sich an mehr Werbung im Streaming gewöhnen\"",
+      "link": "https://www.dwdl.de/interviews/108884/nutzer_werden_sich_an_mehr_werbung_im_streaming_gewoehnen/",
+      "pubDate": "Thu, 10 Dec 2026 08:10:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
     },
     {
       "id": "e8fcfd691c",
@@ -984,6 +1281,15 @@
       "tab": "awards"
     },
     {
+      "id": "e0203f6e14",
+      "title": "Mit Klopp und Kompetenz: Johannes B. Kerner in Bestform",
+      "link": "https://www.dwdl.de/bildschirmhelden2026/108897/mit_klopp_und_kompetenz_johannes_b_kerner_in_bestform/",
+      "pubDate": "Wed, 09 Dec 2026 16:20:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
+    },
+    {
       "id": "0e48f4d2f4",
       "title": "Melissa McCarthy to Receive Carol Burnett Award, Joins Sylvester Stallone as 2027 ‘Golden Eve’ Honoree",
       "link": "https://www.indiewire.com/awards/results/melissa-mccarthy-carol-burnett-award-2027-golden-eve-1235234637/",
@@ -993,6 +1299,24 @@
       "tab": "news"
     },
     {
+      "id": "53c3041371",
+      "title": "Diese Gründer wollen eine Hochkant-Serie für 30.000 Euro liefern",
+      "link": "https://www.dwdl.de/magazin/108892/diese_gruender_wollen_eine_hochkantserie_fuer_30000_euro_liefern/",
+      "pubDate": "Wed, 09 Dec 2026 14:35:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
+    },
+    {
+      "id": "dbd4da555c",
+      "title": "Nach Wahl-Beben: Was wird aus dem MDR in Sachsen-Anhalt?",
+      "link": "https://www.dwdl.de/magazin/108900/nach_wahlbeben_was_wird_aus_dem_mdr_in_sachsenanhalt/",
+      "pubDate": "Wed, 09 Dec 2026 12:00:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
+    },
+    {
       "id": "4671114ec5",
       "title": "Ruben Ostlund on Editing ‘The Entertainment System Is Down’ for Cannes 2027: ‘I Always Cringe’",
       "link": "https://variety.com/2026/film/festivals/ruben-ostlund-cannes-2027-entertainment-system-is-down-1236969825/",
@@ -1000,6 +1324,15 @@
       "source": "Variety Festivals",
       "sourceId": "variety_fest",
       "tab": "festivals"
+    },
+    {
+      "id": "821c9e008e",
+      "title": "\"Wir bleiben!\": Steinbusch über Hürth, Rebranding und Reality",
+      "link": "https://www.dwdl.de/interviews/108888/wir_bleiben_steinbusch_ueber_huerth_rebranding_und_reality/",
+      "pubDate": "Wed, 09 Dec 2026 09:25:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
     },
     {
       "id": "6a77c426d4",
@@ -1020,6 +1353,24 @@
       "tab": "awards"
     },
     {
+      "id": "5174d7cc25",
+      "title": "\"Es muss günstiger werden\": TV-Unterhaltung sucht neue Wege",
+      "link": "https://www.dwdl.de/magazin/108876/es_muss_guenstiger_werden_tvunterhaltung_sucht_neue_wege/",
+      "pubDate": "Tue, 08 Dec 2026 16:00:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
+    },
+    {
+      "id": "9f6edb3663",
+      "title": "Florian Karpf und Martje Friedrich: Gestalter der Konsolidierung",
+      "link": "https://www.dwdl.de/bildschirmhelden2026/108881/florian_karpf_und_martje_friedrich_gestalter_der_konsolidierung/",
+      "pubDate": "Tue, 08 Dec 2026 15:57:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
+    },
+    {
       "id": "54c3195d6d",
       "title": "Annecy Winner ‘The Violinist’ Heads to China as Director Ervin Han Readies ‘Wula’",
       "link": "https://variety.com/2026/film/festivals/annecy-winner-violinist-china-director-wula-1236968583/",
@@ -1027,6 +1378,15 @@
       "source": "Variety Festivals",
       "sourceId": "variety_fest",
       "tab": "festivals"
+    },
+    {
+      "id": "823c4d1871",
+      "title": "\"Sport ist wie AI-Prompting: Man weiß nie, was am Ende rauskommt\"",
+      "link": "https://www.dwdl.de/visionaeronair/108840/sport_ist_wie_aiprompting_man_weiss_nie_was_am_ende_rauskommt/",
+      "pubDate": "Tue, 08 Dec 2026 10:10:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
     },
     {
       "id": "f46a8c7e39",
@@ -1074,6 +1434,15 @@
       "tab": "news"
     },
     {
+      "id": "25618f0bec",
+      "title": "Stephan Schmitter und die Wiederentdeckung der Ambition",
+      "link": "https://www.dwdl.de/bildschirmhelden2026/108862/stephan_schmitter_und_die_wiederentdeckung_der_ambition/",
+      "pubDate": "Mon, 07 Dec 2026 13:13:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
+    },
+    {
       "id": "cf32e24fd9",
       "title": "Ruben Ostlund’s Jury Takes the Stage as Hainan Island Film Festival Opens With Nod to China’s Crossover Hits",
       "link": "https://variety.com/2026/film/festivals/ruben-ostlund-jury-hainan-island-film-festival-opens-1236967501/",
@@ -1081,6 +1450,15 @@
       "source": "Variety Festivals",
       "sourceId": "variety_fest",
       "tab": "festivals"
+    },
+    {
+      "id": "b14ad49860",
+      "title": "\"Es tut mir nicht gut, auf zwei Hochzeiten zu tanzen\"",
+      "link": "https://www.dwdl.de/interviews/108856/es_tut_mir_nicht_gut_auf_zwei_hochzeiten_zu_tanzen/",
+      "pubDate": "Mon, 07 Dec 2026 08:11:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
     },
     {
       "id": "8cc02ad0ed",
@@ -1092,13 +1470,139 @@
       "tab": "festivals"
     },
     {
-      "id": "e7ce56828b",
-      "title": "‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film",
-      "link": "https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012/",
-      "pubDate": "Sun, 06 Dec 2026 08:24:02 +0000",
-      "source": "Variety Festivals",
-      "sourceId": "variety_fest",
-      "tab": "festivals"
+      "id": "4e87802dd1",
+      "title": "Klarer Kopf in stürmischen Zeiten: Ingrid Thurnher hat dem ORF gutgetan",
+      "link": "https://www.dwdl.de/bildschirmhelden2026/108822/klarer_kopf_in_stuermischen_zeiten_ingrid_thurnher_hat_dem_orf_gutgetan/",
+      "pubDate": "Sun, 06 Dec 2026 11:33:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
+    },
+    {
+      "id": "0727452e4c",
+      "title": "Wie Bill und Tom Kaulitz das TV-Lagerfeuer anheizen",
+      "link": "https://www.dwdl.de/bildschirmhelden2026/108844/wie_bill_und_tom_kaulitz_das_tvlagerfeuer_anheizen/",
+      "pubDate": "Sat, 05 Dec 2026 08:15:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
+    },
+    {
+      "id": "139d8bbff9",
+      "title": "Älter werden in Turnschuhen: Wohin steuert ProSieben?",
+      "link": "https://www.dwdl.de/hauptstadtstudio/108838/aelter_werden_in_turnschuhen_wohin_steuert_prosieben/",
+      "pubDate": "Sat, 05 Dec 2026 08:10:00 +0100",
+      "source": "DWDL Magazin",
+      "sourceId": "dwdl_magazin",
+      "tab": "german"
+    },
+    {
+      "id": "9949d99461",
+      "title": "\"Mal ehrlich: Wer will abends noch die Börsenkurse sehen?\"",
+      "link": "https://www.dwdl.de/interviews/108826/mal_ehrlich_wer_will_abends_noch_die_boersenkurse_sehen/",
+      "pubDate": "Fri, 04 Dec 2026 09:10:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "4b3b28578c",
+      "title": "\"Die Essenz meines beruflichen Glücks\": Schöneberger über barba radio",
+      "link": "https://www.dwdl.de/interviews/108711/die_essenz_meines_beruflichen_gluecks_schoeneberger_ueber_barba_radio/",
+      "pubDate": "Fri, 27 Nov 2026 08:00:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "65a82b7015",
+      "title": "Khesrau Behroz: \"Podcast ist nicht der Steigbügel ins Filmbusiness\"",
+      "link": "https://www.dwdl.de/interviews/108713/khesrau_behroz_podcast_ist_nicht_der_steigbuegel_ins_filmbusiness/",
+      "pubDate": "Thu, 26 Nov 2026 15:10:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "d6ee0e4261",
+      "title": "\"Wir beobachten eher das Gegenteil einer Übersättigung\"",
+      "link": "https://www.dwdl.de/interviews/108686/wir_beobachten_eher_das_gegenteil_einer_uebersaettigung/",
+      "pubDate": "Wed, 25 Nov 2026 14:50:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "a7a654f512",
+      "title": "\"Was macht RTL denn jetzt?\": Markus Küttner über \"Virgin Island\"",
+      "link": "https://www.dwdl.de/interviews/108688/was_macht_rtl_denn_jetzt_markus_kuettner_ueber_virgin_island/",
+      "pubDate": "Wed, 25 Nov 2026 09:00:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "706d1a6955",
+      "title": "Hans Sigl: \"Radio ist nach wie vor meine Leidenschaft\"",
+      "link": "https://www.dwdl.de/interviews/108670/hans_sigl_radio_ist_nach_wie_vor_meine_leidenschaft/",
+      "pubDate": "Tue, 24 Nov 2026 13:30:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "58e4af36dd",
+      "title": "\"Unser Podcast lebt auch davon, dass keine Kamera dabei ist\"",
+      "link": "https://www.dwdl.de/interviews/108672/unser_podcast_lebt_auch_davon_dass_keine_kamera_dabei_ist/",
+      "pubDate": "Mon, 23 Nov 2026 16:02:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "fbe81b64a4",
+      "title": "\"Wir arbeiten daran, die Zahl unserer Marken zu reduzieren\"",
+      "link": "https://www.dwdl.de/interviews/108602/wir_arbeiten_daran_die_zahl_unserer_marken_zu_reduzieren/",
+      "pubDate": "Wed, 18 Nov 2026 06:00:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "b2d44bf5b2",
+      "title": "Journalismus-Gipfel: \"Verdammt nochmal: Wir müssen erklären!\"",
+      "link": "https://www.dwdl.de/interviews/108473/journalismusgipfel_verdammt_nochmal_wir_muessen_erklaeren/",
+      "pubDate": "Mon, 09 Nov 2026 11:00:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "3ab105d547",
+      "title": "\"Wenn ich mich beim Weinen filme, ist das Teil meines Jobs\"",
+      "link": "https://www.dwdl.de/interviews/108400/wenn_ich_mich_beim_weinen_filme_ist_das_teil_meines_jobs/",
+      "pubDate": "Tue, 03 Nov 2026 10:33:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "35fe41c92e",
+      "title": "\"Alle wollten Karstadt sein\": Wie ProSiebenSat.1 seine Sender neu positioniert",
+      "link": "https://www.dwdl.de/interviews/108381/alle_wollten_karstadt_sein_wie_prosiebensat1_seine_sender_neu_positioniert/",
+      "pubDate": "Thu, 29 Oct 2026 10:45:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "99ac928a9f",
+      "title": "Umbruch im Creator-Business? \"Erwarte eine Konsolidierungswelle\"",
+      "link": "https://www.dwdl.de/interviews/108355/umbruch_im_creatorbusiness_erwarte_eine_konsolidierungswelle/",
+      "pubDate": "Wed, 28 Oct 2026 08:00:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
     },
     {
       "id": "e6b1740757",
