@@ -1,14 +1,905 @@
 {
-  "fetched_at": "2026-12-17T12:25:55.717917+00:00",
-  "count": 180,
+  "fetched_at": "2026-12-18T12:00:41.409574+00:00",
+  "count": 189,
   "articles": [
     {
-      "id": "b619a3d616",
-      "title": "BBC Warns Jewish Staff Not To Share “Confidential” Information With External Antisemitism Inquiry",
-      "link": "https://deadline.com/2026/12/bbc-jewish-staff-confidential-info-antisemitism-inquiry-1237252998/",
-      "pubDate": "Thu, 17 Dec 2026 12:12:39 +0000",
+      "id": "acaace8e50",
+      "title": "Kevin Connolly Leads Horror Film ‘Break’",
+      "link": "https://deadline.com/2026/12/kevin-connolly-break-randall-emmett-1237254184/",
+      "pubDate": "Fri, 18 Dec 2026 11:58:02 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "f058c88b4e",
+      "title": "Shiver Vertical Locks Licensing Deal With ‘Sharknado’ Studio The Asylum",
+      "link": "https://deadline.com/2026/12/shiver-vertical-sharknado-the-asylum-1237254180/",
+      "pubDate": "Fri, 18 Dec 2026 11:51:19 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "2d018f940e",
+      "title": "Mehr Motsi wagen: Mit Energie und Wärme in neue Gefilde",
+      "link": "https://www.dwdl.de/bildschirmhelden2026/109008/mehr_motsi_wagen_mit_energie_und_waerme_in_neue_gefilde/",
+      "pubDate": "Fri, 18 Dec 2026 12:47:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "69398208dc",
+      "title": "Six talking points for the US film industry in 2027",
+      "link": "https://www.screendaily.com/news/six-talking-points-for-the-us-film-industry-in-2027/5223461.article",
+      "pubDate": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "source": "Screen Daily",
+      "sourceId": "screen_main",
+      "tab": "industry"
+    },
+    {
+      "id": "8bb1c04141",
+      "title": "Working Title Films Appoints Ruby Kaye Senior Talent & Development Executive",
+      "link": "https://deadline.com/2026/12/working-title-hire-ruby-kaye-talent-development-executive-1237254147/",
+      "pubDate": "Fri, 18 Dec 2026 11:26:16 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "574bad80dc",
+      "title": "‘Foundation’ Star Cassian Bilton Sets Directorial Debut ‘The Missing Piece,’ Starring Honor Swinton Byrne and Mila Jankovic (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/global/cassian-bilton-directorial-debut-the-missing-piece-1236978693/",
+      "pubDate": "Fri, 18 Dec 2026 11:03:43 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "7954f94b93",
+      "title": "Yamada Yoji’s ‘Tokyo Taxi,’ Ken Watanabe’s ‘Samurai Vengeance’ Set for Record Japan Foundation U.K. Film Tour (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/news/yamada-yoji-tokyo-taxi-record-uk-tour-japanese-films-1236977944/",
+      "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "10428011d1",
+      "title": "Imelda Staunton Joins Tanya Reynolds, James Norton and Hugh Bonneville in ‘Dog Person’ (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/global/imelda-staunton-james-norton-hugh-bonneville-dog-person-1236978312/",
+      "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "0bcda200a2",
+      "title": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-global-critics-scores-1236779972/",
+      "pubDate": "Fri, 18 Dec 2026 10:56:15 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "5b13f00899",
+      "title": "‘Big Brother’ is U.K.’s Most Complained About Show of 2026 Thanks to Contestants Omar and Rhianna’s ‘Toxic’ Relationship",
+      "link": "https://variety.com/2026/tv/global/big-brother-uk-most-complained-2026-1236978690/",
+      "pubDate": "Fri, 18 Dec 2026 10:51:57 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "1f334d933a",
+      "title": "‘Big Brother’ “Controlling Behavior” Ep Is UK’s Most Complained About TV Of 2026",
+      "link": "https://deadline.com/2026/12/ofcom-most-complained-2026-big-brother-controlling-behavior-1237254156/",
+      "pubDate": "Fri, 18 Dec 2026 10:36:27 +0000",
       "source": "Deadline TV",
       "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "925a33b04b",
+      "title": "Palestine Film Showcase Set for Copenhagen’s CPH:DOX Festival Program",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/palestine-film-showcase-copenhagen-cphdox-docs-conference-1236779993/",
+      "pubDate": "Fri, 18 Dec 2026 09:59:00 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "8edaf225ed",
+      "title": "HBO Max lässt sich neuerdings auch über YouTube buchen",
+      "link": "https://www.dwdl.de/nachrichten/109020/hbo_max_laesst_sich_neuerdings_auch_ueber_youtube_buchen/",
+      "pubDate": "Fri, 18 Dec 2026 10:57:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "3f33f0debc",
+      "title": "ZDF holt \"SOKO Hamburg\" zurück - mit neuen \"Spurenjägern\"",
+      "link": "https://www.dwdl.de/nachrichten/109019/zdf_holt_soko_hamburg_zurueck__mit_neuen_spurenjaegern_/",
+      "pubDate": "Fri, 18 Dec 2026 10:33:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "6b9f531e2b",
+      "title": "UK-Ireland box office preview: ‘Dunesday’ arrives as cinemas prepare for record-breaking weekend",
+      "link": "https://www.screendaily.com/news/uk-ireland-box-office-preview-dunesday-arrives-as-cinemas-prepare-for-record-breaking-weekend/5223509.article",
+      "pubDate": "Fri, 18 Dec 2026 09:16:00 GMT",
+      "source": "Screen Daily",
+      "sourceId": "screen_main",
+      "tab": "industry"
+    },
+    {
+      "id": "2916d1c9bd",
+      "title": "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
+      "link": "https://variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109/",
+      "pubDate": "Fri, 18 Dec 2026 09:00:00 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "a904f3ad0b",
+      "title": "No ‘Dunesday,’ No Problem: 2027 Box Office Forecast to Hit $35B",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967/",
+      "pubDate": "Fri, 18 Dec 2026 09:00:00 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "b057593865",
+      "title": "Sinkendes Interesse am \"Galileo Big Pictures\"-Rückblick",
+      "link": "https://www.dwdl.de/zahlenzentrale/109017/sinkendes_interesse_am_galileo_big_picturesrueckblick/",
+      "pubDate": "Fri, 18 Dec 2026 09:26:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "16ad10fb46",
+      "title": "Was aktuell auf Instagram und TikTok viral geht",
+      "link": "https://www.dwdl.de/magazin/105105/was_aktuell_auf_instagram_und_tiktok_viral_geht/",
+      "pubDate": "Fri, 18 Dec 2026 09:14:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "59e447a614",
+      "title": "Tagesmarktführung für Sport1: Darts hängt Fußball bei Jüngeren ab",
+      "link": "https://www.dwdl.de/zahlenzentrale/109016/tagesmarktfuehrung_fuer_sport1_darts_haengt_fussball_bei_juengeren_ab/",
+      "pubDate": "Fri, 18 Dec 2026 08:56:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "71eb16ba75",
+      "title": "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/news/golden-eve-2027-sylvester-stallone-melissa-mccarthyive-1236978665/",
+      "pubDate": "Fri, 18 Dec 2026 07:38:23 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "3a794c737c",
+      "title": "Anime Was Worth $5 Billion to Netflix in 2025, Matching More Than a Third of Its Revenue Growth",
+      "link": "https://variety.com/2026/tv/news/anime-5-billion-netflix-2025-parrot-analytics-1236978663/",
+      "pubDate": "Fri, 18 Dec 2026 07:38:13 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "72caf0fb24",
+      "title": "Sven Dörrenbächer soll Ausbau von Leonine C_ vorantreiben",
+      "link": "https://www.dwdl.de/nachrichten/109015/sven_doerrenbaecher_soll_ausbau_von_leonine_c__vorantreiben/",
+      "pubDate": "Fri, 18 Dec 2026 08:15:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "de5012d7f5",
+      "title": "Asian Streamer Viu Lines Up 2,000-Plus Hours of Microdramas and Mid-Form Series for 2027",
+      "link": "https://variety.com/2026/tv/news/asian-streamer-viu-2000-hours-microdramas-2027-1236978658/",
+      "pubDate": "Fri, 18 Dec 2026 06:58:19 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "639534453e",
+      "title": "Wie lief das Streaming-Jahr 2026 für RTL, Prime Video und Apple TV?",
+      "link": "https://www.dwdl.de/industry/109007/wie_lief_das_streamingjahr_2026_fuer_rtl_prime_video_und_apple_tv/",
+      "pubDate": "Fri, 18 Dec 2026 07:48:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "918914afa8",
+      "title": "Elizabeth Holmes Vows “Now You Can See Everything” In Latest Bid To Repeal Fraud Conviction",
+      "link": "https://deadline.com/2026/12/elizabeth-holmes-fraud-filing-you-can-see-everything-film-1237254061/",
+      "pubDate": "Fri, 18 Dec 2026 06:20:40 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "06cb7d0071",
+      "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’",
+      "link": "https://variety.com/2026/music/news/justin-timberlake-hurt-britney-spears-abortion-memoir-1236976371/",
+      "pubDate": "Fri, 18 Dec 2026 03:45:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "cc9cc8b57e",
+      "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+      "link": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
+      "pubDate": "Fri, 18 Dec 2026 03:30:00 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "4a74bdb2ce",
+      "title": "Donnie Wahlberg Mourns Death Of ‘Blue Bloods’ Makeup Artist Nicole Cerro: “Truly A Special Person”",
+      "link": "https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/",
+      "pubDate": "Fri, 18 Dec 2026 03:25:39 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "bad7922e63",
+      "title": "Aaron Taylor-Johnson Learned To “Walk On All Fours” For ‘Werwulf’, “Didn’t Speak A Single Word” For Six Weeks",
+      "link": "https://deadline.com/2026/12/aaron-taylor-johnson-learned-walk-all-fours-werwulf-1237253935/",
+      "pubDate": "Fri, 18 Dec 2026 02:46:33 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "2570e61d95",
+      "title": "‘SNL’ Promo: It Seems Timothée Chalamet Is Still Bitter About Not Winning An Oscar",
+      "link": "https://deadline.com/2026/12/snl-promo-timothee-chalamet-oscar-1237253898/",
+      "pubDate": "Fri, 18 Dec 2026 02:43:41 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "2b819aa516",
+      "title": "Where to Watch ‘Frisco King,’ Taylor Sheridan’s ‘Tulsa King’ Spinoff Starring Samuel L. Jackson",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-frisco-king-season-1-tulsa-king-spinoff-free-1236779736/",
+      "pubDate": "Fri, 18 Dec 2026 02:06:43 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "b2c6880e4e",
+      "title": "Justin Timberlake Reveals He Was Sexually Abused as a Child: ‘I Didn’t Know How to Process What Had Happened to Me’",
+      "link": "https://variety.com/2026/music/news/justin-timberlake-child-abuse-documentary-1236978217/",
+      "pubDate": "Fri, 18 Dec 2026 02:00:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "1592f4add9",
+      "title": "How Many Post-Credit Scenes Does ‘Avengers: Doomsday’ Have?",
+      "link": "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/",
+      "pubDate": "Fri, 18 Dec 2026 02:00:00 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "e019ed19f6",
+      "title": "‘Josephine’ Editing Leaned Into the Unscripted to Capture an 8-Year-Old’s Traumatized Descent — Watch",
+      "link": "https://www.indiewire.com/features/craft/josephine-editor-craft-roundtables-1235237849/",
+      "pubDate": "Fri, 18 Dec 2026 02:00:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "89a5230cf4",
+      "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+      "link": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
+      "pubDate": "Fri, 18 Dec 2026 01:59:44 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "da8b9f6d75",
+      "title": "David Letterman and Julia Roberts Reunite for First Time in Decade — and Dropped Paint Off Rooftop",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/david-letterman-julia-roberts-reunite-netflix-show-painting-1236779112/",
+      "pubDate": "Fri, 18 Dec 2026 01:45:38 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "a2b6073e8d",
+      "title": "Robert Pattinson & Matt Reeves Remaking ‘The Hidden’ 1987 Sci-Fi Thriller",
+      "link": "https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859/",
+      "pubDate": "Fri, 18 Dec 2026 01:41:20 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "1936f77b91",
+      "title": "‘Avengers: Doomsday’ Ending Explained: [SPOILER] Returns and What That Credits Scene Means for ‘Secret Wars’",
+      "link": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/",
+      "pubDate": "Fri, 18 Dec 2026 01:30:00 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "09243ce10c",
+      "title": "Why the Editing in ‘La Bola Negra’ Couldn’t Be ‘Invisible’ Across the Film’s Three Timelines — Watch",
+      "link": "https://www.indiewire.com/features/craft/la-bola-negra-editing-craft-roundtables-1235237830/",
+      "pubDate": "Fri, 18 Dec 2026 01:30:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "1810f31e95",
+      "title": "Matt Damon Jokes He’s a Better Actor Than Ben Affleck Because His ‘The Rip’ Character Scored Higher With Netflix Data Team",
+      "link": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/",
+      "pubDate": "Fri, 18 Dec 2026 01:19:09 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "996220b1a7",
+      "title": "‘Drag Race Philippines All Stars’ Edition to Premiere on WOW Presents Plus in 2027 (EXCLUSIVE)",
+      "link": "https://variety.com/2026/artisans/news/drag-race-philippines-all-stars-edition-2027-1236978356/",
+      "pubDate": "Fri, 18 Dec 2026 01:00:00 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "e27eb598e2",
+      "title": "The ‘Michael’ Editor Explains How He Kept Audiences Engaged After Losing Half the Movie — Watch",
+      "link": "https://www.indiewire.com/features/craft/michael-editor-craft-roundtables-1235237695/",
+      "pubDate": "Fri, 18 Dec 2026 01:00:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "7badb550e7",
+      "title": "Joy Behar Taking A Step Back From ‘The View’ Amid Shoulder Recovery: “I’ll Be Here Once In A While, But Not Every Day”",
+      "link": "https://deadline.com/2026/12/joy-behar-step-back-the-view-shoulder-recovery-1237253813/",
+      "pubDate": "Fri, 18 Dec 2026 00:32:45 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "ce3ff53e23",
+      "title": "Robert Pattinson, Matt Reeves to Produce ‘The Hidden’ Remake at New Line (Exclusive)",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853/",
+      "pubDate": "Fri, 18 Dec 2026 00:17:34 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "a3012f6696",
+      "title": "Verdict Reached In ‘Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial",
+      "link": "https://deadline.com/2026/12/scrubs-producer-rape-trial-to-jury-1237244548/",
+      "pubDate": "Fri, 18 Dec 2026 00:15:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "48c119027e",
+      "title": "Letitia Wright Says Marvel Cut “Hella Fight Scenes” From ‘Avengers: Doomsday’",
+      "link": "https://deadline.com/2026/12/letitia-wright-marvel-cut-hella-fight-scenes-avengers-doomsday-1237253735/",
+      "pubDate": "Fri, 18 Dec 2026 00:10:19 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "989dd97e00",
+      "title": "Oscar Predictions: ‘You Can See Everything,’ Christopher Nolan, John Malkovich and Julianne Moore Lead as Precursors Head Into Holiday Break",
+      "link": "https://variety.com/lists/2027-oscars-predictions/",
+      "pubDate": "Fri, 18 Dec 2026 00:05:00 +0000",
+      "source": "Variety Contenders",
+      "sourceId": "variety_cont",
+      "tab": "awards"
+    },
+    {
+      "id": "5c825064c8",
+      "title": "How ‘Digger’ Used Sound to Separate Its Two Worlds — Watch",
+      "link": "https://www.indiewire.com/features/craft/digger-sound-editor-craft-roundtables-1235237653/",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "1b95f0b178",
+      "title": "‘The Gilded Age’ Hits Another Series High Viewership Ahead Of Season 4 Finale On HBO",
+      "link": "https://deadline.com/2026/12/the-gilded-age-ratings-viewership-record-episode-407-1237253696/",
+      "pubDate": "Thu, 17 Dec 2026 23:50:09 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "c6d4c042cc",
+      "title": "Is ‘Digger’ Back From the Dead? Five Oscar Shortlists Have Tom Cruise’s Box Office Bomb in the Best Picture Conversation",
+      "link": "https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/",
+      "pubDate": "Thu, 17 Dec 2026 23:46:58 +0000",
+      "source": "Variety Contenders",
+      "sourceId": "variety_cont",
+      "tab": "awards"
+    },
+    {
+      "id": "ec6d87b7f7",
+      "title": "Streaming Ratings: ‘The Hunting Wives’ Gets Back on Top",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-nov-30-dec-6-2026-1236779475/",
+      "pubDate": "Thu, 17 Dec 2026 23:41:43 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "25a322387a",
+      "title": "NBC Developing Comedy Series ‘Safety First’ From Chelsea Frei, Sierra Ornelas & Denis Leary",
+      "link": "https://deadline.com/2026/12/nbc-developing-series-safety-first-1237253669/",
+      "pubDate": "Thu, 17 Dec 2026 23:30:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "5e33738dfc",
+      "title": "‘Narnia’ Trailer Sparks Another Petition To Recast Meryl Streep’s Aslan With “Male Voice Actor”",
+      "link": "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
+      "pubDate": "Thu, 17 Dec 2026 23:19:51 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "ae660ba8b8",
+      "title": "Inside the Official World Cup Doc: Fans, Mbappé and a Viral Moment Filmed on an iPhone",
+      "link": "https://www.hollywoodreporter.com/movies/movie-features/inside-disney-plus-fifa-world-cup-doc-director-oliver-stone-1236779162/",
+      "pubDate": "Thu, 17 Dec 2026 23:14:57 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "5b10d61763",
+      "title": "Wie die ARD ihre \"Charité\" wieder auf Kurs bringen will",
+      "link": "https://www.dwdl.de/magazin/108970/wie_die_ard_ihre_charit_wieder_auf_kurs_bringen_will_/",
+      "pubDate": "Fri, 18 Dec 2026 00:01:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "3c2ff55e65",
+      "title": "‘The Invite’: Read The Screenplay By Will McCormack & Rashida Jones That Finds Comedy In The Uncomfortable Realities Of Marriage",
+      "link": "https://deadline.com/2026/12/the-invite-script-read-the-screenplay-olivia-wilde-movie-1237253511/",
+      "pubDate": "Thu, 17 Dec 2026 23:00:00 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "f850e63d82",
+      "title": "Eddie Murphy Drama ‘The Chairman’ a Go at Peacock With New Showrunners, Guy Ritchie Directing",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/eddie-murphy-the-chairman-peacock-series-order-1236779679/",
+      "pubDate": "Thu, 17 Dec 2026 22:57:05 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "9d21aa03b4",
+      "title": "‘Gilded Age’ Hits New Viewership High With Season 4 Penultimate Episode",
+      "link": "https://variety.com/2026/tv/news/gilded-age-viewership-high-season-4-episode-7-1236978487/",
+      "pubDate": "Thu, 17 Dec 2026 22:44:23 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "d9e68f055e",
+      "title": "Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners",
+      "link": "https://variety.com/2026/tv/news/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-1236978377/",
+      "pubDate": "Thu, 17 Dec 2026 22:30:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "f2497afe13",
+      "title": "Eddie Murphy’s ‘The Chairman’ Gets Peacock Series Order As John-Henry Butterworth & Georgia Lee Take Over As Drama’s Showrunners; Guy Ritchie Newly Aboard As Director-EP",
+      "link": "https://deadline.com/2026/12/eddie-murphy-the-chairman-gets-new-showrunners-guy-ritchie-1237253574/",
+      "pubDate": "Thu, 17 Dec 2026 22:30:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "75f0e7c644",
+      "title": "Seth Rogen Wants To “Keep Making” ‘The Muppet Show’: “Would Love Nothing More”",
+      "link": "https://deadline.com/2026/12/seth-rogen-wants-keep-making-the-muppet-show-1237253606/",
+      "pubDate": "Thu, 17 Dec 2026 22:28:06 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "673233e73c",
+      "title": "The Producers Behind ‘Elsinore’ and ‘A Talent for Murder’ Are Always Ready to Take a Gamble",
+      "link": "https://www.indiewire.com/awards/industry/producers-elsinore-a-talent-for-murder-oscars-interview-1235237704/",
+      "pubDate": "Thu, 17 Dec 2026 22:19:26 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "98f8434072",
+      "title": "Netflix And FIFA Confirm Streaming Exclusive In U.S. For 2030 And 2034 World Cup Tournaments",
+      "link": "https://deadline.com/2026/12/netflix-fifa-world-cup-rights-2030-2034-1237253586/",
+      "pubDate": "Thu, 17 Dec 2026 22:04:03 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "c11ab8306f",
+      "title": "Charlamagne Tha God Talks AI, Midterm Politics and Trump, Media Consolidation and the Death of Monoculture: ‘All That Infrastructure Means Nothing if You Don’t Have the Creators’",
+      "link": "https://variety.com/2026/biz/news/charlamagne-tha-god-ai-trump-druski-kai-cenat-strictly-1236978343/",
+      "pubDate": "Thu, 17 Dec 2026 22:03:30 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "b9dc300d8d",
+      "title": "‘Survivor’ Season 51 Winner on the Art of Hiding in Plain Sight",
+      "link": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-winner-sharonda-interview-1236779476/",
+      "pubDate": "Thu, 17 Dec 2026 22:02:05 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "61d4d25ea7",
+      "title": "How Netflix’s ‘Unaccustomed Earth’ Puts Jhumpa Lahiri’s Characters Around One Thanksgiving Table – and Why Its Creative Team Doubts Hollywood Has Changed",
+      "link": "https://variety.com/2026/tv/news/unaccustomed-earth-jhumpa-lahiri-stories-netflix-1236975039/",
+      "pubDate": "Thu, 17 Dec 2026 22:00:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "0bd77cbb25",
+      "title": "Australia’s $1.7 Billion Drama Production Spend Is Second-Highest on Record as International Shoots Climb",
+      "link": "https://variety.com/2026/tv/news/australia-1-7-billion-drama-spend-second-highest-record-1236977963/",
+      "pubDate": "Thu, 17 Dec 2026 22:00:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "c34dab983f",
+      "title": "HBO Orders ‘Sunken Meadow’ Pilot From Mac Smullen, LuckyChap And North Road TV Studios With Antonio Campos Directing and Producing",
+      "link": "https://deadline.com/2026/12/hbo-sunken-meadow-mac-smullen-antonio-campos-luckychap-1237253369/",
+      "pubDate": "Thu, 17 Dec 2026 22:00:00 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "3ad37e8b4e",
+      "title": "‘Who’s In The Band?’: Louis Tomlinson, Mel B, Ray Daniels & Savan Kotecha Set As Judges For ABC Music Competition Series",
+      "link": "https://deadline.com/2026/12/whos-in-the-band-louis-tomlinson-mel-b-ray-daniels-1237253307/",
+      "pubDate": "Thu, 17 Dec 2026 22:00:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "e3ef12d01a",
+      "title": "Netflix Pledges Free Access to 2030 World Cup via Watch Parties as Sports Mega Deal Becomes Official",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/netflix-pledges-free-access-world-cup-watch-parties-deal-1236779521/",
+      "pubDate": "Thu, 17 Dec 2026 22:00:00 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "935b807a25",
+      "title": "‘Free Bert’: Netflix Comedy Series Unveils Season 2 Trailer & Photos",
+      "link": "https://deadline.com/2026/12/free-bert-netflix-season-2-trailer-photos-release-date-1237253554/",
+      "pubDate": "Thu, 17 Dec 2026 21:45:57 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "6f6993d971",
+      "title": "Sonia Ammar, Asha Banks, Shak Benjamin, Oliver Edis, Fernando Lindez and Loki Olin Cast in Prime Video’s ‘Rally’",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/prime-video-rally-casts-six-actors-julie-plec-tennis-1236779541/",
+      "pubDate": "Thu, 17 Dec 2026 21:41:14 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "013de05d1d",
+      "title": "Ethan Hawke, Betty Gilpin and Sterlin Harjo Explain How ‘The Lowdown’ Avoided the Sophomore Slump “Season Two Is a Jump Off a High Dive”",
+      "link": "https://www.hollywoodreporter.com/tv/tv-videos/ethan-hawke-betty-gilpin-sterlin-harjo-lowdown-season-2-1236776639/",
+      "pubDate": "Thu, 17 Dec 2026 21:33:28 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "afd4eae680",
+      "title": "It’s the Most Wonderful Time of the Year … to Binge Reality TV: 38 Episodes Set Around the Holidays",
+      "link": "https://www.hollywoodreporter.com/lists/holiday-christmas-reality-tv-episodes/",
+      "pubDate": "Thu, 17 Dec 2026 21:31:59 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "454546185b",
+      "title": "I Watched 12 Free Episodes of Horrible AI Clark Gable So You Don’t Have to",
+      "link": "https://www.indiewire.com/features/commentary/ai-clark-gable-bettie-page-microdrama-bad-1235237578/",
+      "pubDate": "Thu, 17 Dec 2026 21:11:40 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "8be59bd1f2",
+      "title": "IndieWire’s ‘Screen Talk’ Podcast Hosts Reveal Their Top 10 Films of 2026",
+      "link": "https://www.indiewire.com/features/podcast/screen-talk-podcast-top-10-films-2026-1235237741/",
+      "pubDate": "Thu, 17 Dec 2026 21:00:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "16e9270654",
+      "title": "‘La Gradiva’ Review: Cannes Critics’ Week Winner Is a Wholly Transporting Story of Youth",
+      "link": "https://www.indiewire.com/criticism/movies/la-gradiva-review-marine-atlan-1235195477/",
+      "pubDate": "Thu, 17 Dec 2026 20:45:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "9c8ca94bd4",
+      "title": "Hans Beimler, Writer-Producer on ‘Star Trek: The Next Generation’ and ‘Deep Space Nine,’ Dies at 73",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/hans-beimler-dead-star-trek-next-generation-deep-space-nine-1236779480/",
+      "pubDate": "Thu, 17 Dec 2026 20:44:44 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "3cc82f4a1c",
+      "title": "‘Primetime’ Star Skyler Gisondo Didn’t Think It Could Be Like This",
+      "link": "https://www.indiewire.com/awards/consider-this/primetime-star-skyler-gisondo-awards-robert-pattinson-next-1235236864/",
+      "pubDate": "Thu, 17 Dec 2026 20:30:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "7f8f44c422",
+      "title": "J.A. Bayona To Direct & Produce Feature Take Of Manga Series ‘Attack On Titan’ For Warner Bros",
+      "link": "https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/",
+      "pubDate": "Thu, 17 Dec 2026 20:15:00 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "4c3f51712d",
+      "title": "Highways Lab, Rideback Rise Unveil Director and Editor Development Program Fellows (Exclusive)",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/highways-lab-rideback-rise-fellows-1236778824/",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "a77986f813",
+      "title": "‘Dune 3’ Director Denis Villeneuve on Finding His Bond on Arrakis, Anya Taylor-Joy’s ‘Psychotic’ Role, and Frank Herbert’s AI Prescience",
+      "link": "https://www.indiewire.com/features/interviews/dune-3-denis-villeneuve-robert-pattinson-bond-ai-1235237537/",
+      "pubDate": "Thu, 17 Dec 2026 19:57:01 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "d9c3ba195a",
+      "title": "Paramount Animation Developing Kate DiCamillo, Emily Krempholtz Books for Two Female-Led Features (Exclusive)",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/paramount-animation-kate-dicamillo-emily-krempholtz-books-1236779398/",
+      "pubDate": "Thu, 17 Dec 2026 19:55:27 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "839d72207a",
+      "title": "Robin Williams, Dustin Hoffman Told ‘Hook’ Child Actor to “Get Out” of Hollywood “While You Still Can”",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236779345/",
+      "pubDate": "Thu, 17 Dec 2026 19:28:06 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "0e88c0e71f",
+      "title": "Matthew McConaughey Sets Rom-Com Return to Play President for Netflix’s ‘Affairs of the State’ With Rosamund Pike",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/matthew-mcconaughey-rom-com-netflix-affairs-of-state-pike-1236779401/",
+      "pubDate": "Thu, 17 Dec 2026 19:00:33 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "8f6a4895ff",
+      "title": "Recent Oscar Winner to Launch Best in Short, a Festival Where All 45 Shortlisted Shorts Are Invited",
+      "link": "https://www.indiewire.com/news/festivals/best-in-short-2027-invite-45-oscar-shortlisted-shorts-1235237598/",
+      "pubDate": "Thu, 17 Dec 2026 19:00:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "9a27c0d9c5",
+      "title": "How the New Steven Soderbergh 4K Box Set Makes 8 of His Most Daring Films Look and Sound Better Than Ever",
+      "link": "https://www.indiewire.com/features/interviews/steven-soderbergh-4k-box-set-remastered-movies-1235237191/",
+      "pubDate": "Thu, 17 Dec 2026 18:52:43 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "ed54d48898",
+      "title": "‘Jumanji: Open World’ Is a Christmas Movie, According to Dwayne Johnson",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-christmas-movie-dwayne-johnson-dunesday-1236779354/",
+      "pubDate": "Thu, 17 Dec 2026 18:39:02 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "afb5303875",
+      "title": "‘Avengers: Doomsday’ posts $101.3m international opening day box office led by China, UK record",
+      "link": "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article",
+      "pubDate": "Thu, 17 Dec 2026 17:44:00 GMT",
+      "source": "Screen Daily",
+      "sourceId": "screen_main",
+      "tab": "industry"
+    },
+    {
+      "id": "2700d0178d",
+      "title": "‘Quiztopia’ Review: Netflix’s Dystopian Thriller Mimics ‘Squid Game’ Without Matching It",
+      "link": "https://www.indiewire.com/criticism/shows/quiztopia-review-netflix-new-squid-game-japanese-series-1235236748/",
+      "pubDate": "Thu, 17 Dec 2026 17:30:00 +0000",
+      "source": "IndieWire TV",
+      "sourceId": "indiewire_tv",
+      "tab": "news"
+    },
+    {
+      "id": "e74f0ad72f",
+      "title": "Von \"Mabuse\" bis \"Dolly\": Berlinale gibt deutschen Serien mehr Raum",
+      "link": "https://www.dwdl.de/nachrichten/109014/von_mabuse_bis_dolly_berlinale_gibt_deutschen_serien_mehr_raum/",
+      "pubDate": "Thu, 17 Dec 2026 17:23:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "c30eb65527",
+      "title": "Bundestag beschließt Investitionspflicht für Streamingdienste",
+      "link": "https://www.dwdl.de/nachrichten/109012/bundestag_beschliesst_investitionspflicht_fuer_streamingdienste/",
+      "pubDate": "Thu, 17 Dec 2026 17:16:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "314c6fb818",
+      "title": "Eigener Bereich: Deutsche Telekom startet MagentaTV Kids",
+      "link": "https://www.dwdl.de/nachrichten/109013/eigener_bereich_deutsche_telekom_startet_magentatv_kids/",
+      "pubDate": "Thu, 17 Dec 2026 16:59:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "d572a80000",
+      "title": "Pia Osterhaus macht \"Kassensturz\" im ZDF-Vorabendprogramm",
+      "link": "https://www.dwdl.de/nachrichten/109011/pia_osterhaus_macht_kassensturz_im_zdfvorabendprogramm/",
+      "pubDate": "Thu, 17 Dec 2026 16:50:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "38c6254b68",
+      "title": "12 outstanding performances from non-English-language films for awards voters to watch",
+      "link": "https://www.screendaily.com/features/12-outstanding-performances-from-non-english-language-films-for-awards-voters-to-watch/5223133.article",
+      "pubDate": "Thu, 17 Dec 2026 15:08:00 GMT",
+      "source": "Screen Daily",
+      "sourceId": "screen_main",
+      "tab": "industry"
+    },
+    {
+      "id": "8392be6f08",
+      "title": "Neo setzt auf \"Tschappel\" und den \"Fall Thomas Anders\"",
+      "link": "https://www.dwdl.de/nachrichten/109010/neo_setzt_auf_tschappel_und_den_fall_thomas_anders/",
+      "pubDate": "Thu, 17 Dec 2026 15:51:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "541942a178",
+      "title": "True Brit collapse: details emerge of beleaguered distributor’s financial challenges",
+      "link": "https://www.screendaily.com/news/true-brit-collapse-details-emerge-of-beleaguered-distributors-financial-challenges/5223477.article",
+      "pubDate": "Thu, 17 Dec 2026 14:12:00 GMT",
+      "source": "Screen Daily",
+      "sourceId": "screen_main",
+      "tab": "industry"
+    },
+    {
+      "id": "22197170a0",
+      "title": "THR’s Directors Roundtable: Curry Barker, Denis Villeneuve and Olivia Wilde on Bond, Battles and Popcorn Buckets",
+      "link": "https://www.hollywoodreporter.com/movies/movie-features/director-roundtable-curry-barker-denis-villeneuve-watch-1236777332/",
+      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "source": "THR Awards",
+      "sourceId": "thr_awards",
+      "tab": "awards"
+    },
+    {
+      "id": "186eb44d61",
+      "title": "‘Unaccustomed Earth’ Review: Netflix’s Cozy Cancer Romance Courts Everyone and No One at Once",
+      "link": "https://www.indiewire.com/criticism/shows/unaccustomed-earth-review-netflix-series-cancer-romance-1235236221/",
+      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
+      "source": "IndieWire TV",
+      "sourceId": "indiewire_tv",
       "tab": "news"
     },
     {
@@ -21,120 +912,12 @@
       "tab": "german"
     },
     {
-      "id": "2ba8649f5e",
-      "title": "Denis Villeneuve Says Robert Pattinson Will Bring “Inner Darkness And Ambiguity” To James Bond",
-      "link": "https://deadline.com/2026/12/denis-villeneuve-robert-pattinson-james-bond-inner-darkness-1237253037/",
-      "pubDate": "Thu, 17 Dec 2026 12:06:49 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "5e1fffc028",
-      "title": "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
-      "link": "https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
-      "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "b3b0839625",
-      "title": "‘The Odyssey,’ ‘The Invite’ Top Nominations for London Critics’ Circle Film Awards",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/the-odyssey-the-invite-london-critics-circle-film-awards-1236779131/",
-      "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "cbfbfd8ce3",
-      "title": "London Critics’ Circle unveils nominations for 2027 Film Awards",
-      "link": "https://www.screendaily.com/news/london-critics-circle-unveils-nominations-for-2027-film-awards/5223466.article",
-      "pubDate": "Thu, 17 Dec 2026 11:59:00 GMT",
-      "source": "Screen Daily",
-      "sourceId": "screen_main",
-      "tab": "industry"
-    },
-    {
-      "id": "a5f5523fb8",
-      "title": "TikTok Hit With $2B European Union Fine Over  ‘Addictive Features’",
-      "link": "https://deadline.com/2026/12/tiktok-hit-2b-european-union-fine-addictive-features-1237253028/",
-      "pubDate": "Thu, 17 Dec 2026 11:55:04 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "740c68561e",
-      "title": "Nicole Agudo Berbel und die Kunst, Porzellan zu kitten",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/109005/nicole_agudo_berbel_und_die_kunst_porzellan_zu_kitten/",
-      "pubDate": "Thu, 17 Dec 2026 12:28:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
-      "id": "6fbba8b000",
-      "title": "Doctor Foster Is Chasing Her Happily-Ever-After In Trailer For BBC Thriller’s Return",
-      "link": "https://deadline.com/2026/12/doctor-foster-season-3-trailer-bbc-suranne-jones-1237253008/",
-      "pubDate": "Thu, 17 Dec 2026 11:22:24 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "40612114d0",
-      "title": "Berlinale Series Market Selects 2027 Lineup Unveiled, Led by Lynn Novick and Ken Burns’ ‘Crime and Punishment in America’",
-      "link": "https://variety.com/2026/film/global/berlinale-series-market-selects-2027-lineup-1236977762/",
-      "pubDate": "Thu, 17 Dec 2026 11:12:04 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
       "id": "70081092ab",
       "title": "Dyn trennt sich von seinen Feldhockey-Übertragungen",
       "link": "https://www.dwdl.de/nachrichten/109006/dyn_trennt_sich_von_seinen_feldhockeyuebertragungen/",
       "pubDate": "Thu, 17 Dec 2026 12:12:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
-      "id": "ee5fc926c6",
-      "title": "‘Woman Unknown,’ ‘Coward’ Actors Among 2027 European Shooting Stars",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/european-shooting-stars-2027-woman-unknown-coward-1236779165/",
-      "pubDate": "Thu, 17 Dec 2026 10:59:46 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "c29ade3574",
-      "title": "Screen critics pick 2026 highlights including favourite performances and debuts - The Screen Podcast",
-      "link": "https://www.screendaily.com/news/screen-critics-pick-2026-highlights-including-favourite-performances-and-debuts-the-screen-podcast/5223458.article",
-      "pubDate": "Thu, 17 Dec 2026 10:48:00 GMT",
-      "source": "Screen Daily",
-      "sourceId": "screen_main",
-      "tab": "industry"
-    },
-    {
-      "id": "891820d82a",
-      "title": "Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’",
-      "link": "https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
-      "pubDate": "Thu, 17 Dec 2026 10:24:49 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "7db92fb5d7",
-      "title": "Schnabel folgt auf Arno Müller, Zervakis macht Kinder-Podcast",
-      "link": "https://www.dwdl.de/audioupdate/109003/schnabel_folgt_auf_arno_mueller_zervakis_macht_kinderpodcast/",
-      "pubDate": "Thu, 17 Dec 2026 11:18:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
       "tab": "german"
     },
     {
@@ -142,62 +925,26 @@
       "title": "Der NDR hat wieder ein Walross - aber nur noch KI-generiert",
       "link": "https://www.dwdl.de/nachrichten/109004/der_ndr_hat_wieder_ein_walross__aber_nur_noch_kigeneriert/",
       "pubDate": "Thu, 17 Dec 2026 11:13:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
       "tab": "german"
-    },
-    {
-      "id": "6a37cb9587",
-      "title": "‘Woman Unknown’, ‘Coward’ actors among European Shooting Stars 2027",
-      "link": "https://www.screendaily.com/news/woman-unknown-coward-actors-among-european-shooting-stars-2027/5223475.article",
-      "pubDate": "Thu, 17 Dec 2026 10:12:00 GMT",
-      "source": "Screen Daily",
-      "sourceId": "screen_main",
-      "tab": "industry"
-    },
-    {
-      "id": "96ce66e297",
-      "title": "Owen Cooper Confirmed as Lead in Ridley Scott’s ‘Treasure Island’ Movie With Hugh Jackman, Hugh Grant",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/",
-      "pubDate": "Thu, 17 Dec 2026 10:10:05 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "c28632b1b1",
-      "title": "Sky Italia Appoints Former Italian State Broadcaster RAI Chief Fabrizio Salini as EVP of Sports, News, and Entertainment",
-      "link": "https://variety.com/2026/tv/global/sky-italia-italian-broadcaster-rai-fabrizio-salini-evp-1236977729/",
-      "pubDate": "Thu, 17 Dec 2026 09:50:14 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
     },
     {
       "id": "ea4473ecc2",
       "title": "Kabel Eins startet mit Formel Eins und Peter Giesel ins Jahr",
       "link": "https://www.dwdl.de/nachrichten/109002/kabel_eins_startet_mit_formel_eins_und_peter_giesel_ins_jahr/",
       "pubDate": "Thu, 17 Dec 2026 10:43:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
       "tab": "german"
-    },
-    {
-      "id": "80b6e84f47",
-      "title": "Jimmy Kimmel Thanks Trump for ABC Show Renewal: ‘Without You, I Would Be at Home Enjoying My Life’",
-      "link": "https://variety.com/2026/tv/global/jimmy-kimmel-thanks-trump-abc-show-renewal-1236977734/",
-      "pubDate": "Thu, 17 Dec 2026 09:16:16 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
     },
     {
       "id": "209f4c01e9",
       "title": "\"Toggo Junior\": Das soll der neue Pay-TV-Ableger bieten",
       "link": "https://www.dwdl.de/nachrichten/108994/toggo_junior_das_soll_der_neue_paytvableger_bieten/",
       "pubDate": "Thu, 17 Dec 2026 09:56:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
       "tab": "german"
     },
     {
@@ -205,314 +952,26 @@
       "title": "AfD und BSW blockieren Digitale-Medien-Staatsvertrag doch nicht",
       "link": "https://www.dwdl.de/nachrichten/108999/afd_und_bsw_blockieren_digitalemedienstaatsvertrag_doch_nicht/",
       "pubDate": "Thu, 17 Dec 2026 09:48:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
       "tab": "german"
-    },
-    {
-      "id": "6e47a68462",
-      "title": "The 25 Best Film Performances of 2026",
-      "link": "https://www.hollywoodreporter.com/lists/best-film-performances-2026/",
-      "pubDate": "Thu, 17 Dec 2026 08:23:13 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "24db8c2315",
-      "title": "Horst Lichter verweist Prange am Mittwoch auf Platz 2",
-      "link": "https://www.dwdl.de/zahlenzentrale/109001/horst_lichter_verweist_prange_am_mittwoch_auf_platz_2/",
-      "pubDate": "Thu, 17 Dec 2026 09:14:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
-      "id": "a5f1eba8e0",
-      "title": "‘Unaccustomed Earth’ Review: Freida Pinto Leads a Masterful Drama About Love, Loss and Friendship",
-      "link": "https://variety.com/2026/tv/reviews/unaccustomed-earth-review-netflix-1236973989/",
-      "pubDate": "Thu, 17 Dec 2026 08:01:00 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "254cb67090",
-      "title": "‘Unaccustomed Earth’ Review: Freida Pinto and Sarayu Blue Lead Netflix’s Listless, Graceless Jhumpa Lahiri Adaptation",
-      "link": "https://www.hollywoodreporter.com/tv/tv-reviews/unaccustomed-earth-review-freida-pinto-sarayu-blue-netflix-1236775775/",
-      "pubDate": "Thu, 17 Dec 2026 08:01:00 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "5f3562f1ef",
-      "title": "Darts-WM siegt bei Jüngeren, Joko & Klaas mit Tiefstwert",
-      "link": "https://www.dwdl.de/zahlenzentrale/109000/dartswm_siegt_bei_juengeren_joko__klaas_mit_tiefstwert/",
-      "pubDate": "Thu, 17 Dec 2026 08:56:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
-      "id": "f880fcc59f",
-      "title": "Cast & Crew On Hugh Bonneville Film ‘Tragedy Man’ Face Wait For Payment Amid Funding Issues",
-      "link": "https://deadline.com/2026/12/cast-crew-hugh-bonneville-film-tragedy-man-payment-delay-1237251866/",
-      "pubDate": "Thu, 17 Dec 2026 07:50:20 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "9bacbe7c3a",
-      "title": "Kore-eda Hirokazu, Imanaka Kohei and Sunada Mami Go Behind Arashi’s Farewell Tour in Prime Video Documentary: ‘A Truly Precious Opportunity’ (EXCLUSIVE)",
-      "link": "https://variety.com/2026/tv/news/kore-eda-hirokazu-arashi-farewell-doc-1236977698/",
-      "pubDate": "Thu, 17 Dec 2026 07:42:37 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "67b3a78657",
-      "title": "Shinkai Makoto Reveals ‘Suzume’ Follow-Up Is Titled ‘Window Between Us,’ Sets 2027 Japan Release",
-      "link": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
-      "pubDate": "Thu, 17 Dec 2026 06:59:20 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "c2a4c894af",
-      "title": "Adivi Sesh’s Agent Gopi Look in Spy Sequel ‘G2’ Unveiled by Emraan Hashmi, Wamiqa Gabbi",
-      "link": "https://variety.com/2026/film/news/adivi-sesh-g2-spy-poster-emraan-hashmi-wamiqa-gabbi-1236977674/",
-      "pubDate": "Thu, 17 Dec 2026 06:39:07 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "2c901a6663",
-      "title": "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’",
-      "link": "https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/",
-      "pubDate": "Thu, 17 Dec 2026 06:07:35 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "9fef41b99c",
-      "title": "Crunchyroll Reveals Makoto Shinkai’s Next Film As ‘Window Between Us’",
-      "link": "https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/",
-      "pubDate": "Thu, 17 Dec 2026 05:30:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "62108e5f9f",
-      "title": "Crunchyroll Reveals Title of Makoto Shinkai’s Next Anime Feature",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069/",
-      "pubDate": "Thu, 17 Dec 2026 05:24:44 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "1f8bb1ac1c",
-      "title": "Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now”",
-      "link": "https://deadline.com/2026/12/jimmy-kimmel-thanks-president-trump-abc-renewal-1237252932/",
-      "pubDate": "Thu, 17 Dec 2026 05:07:44 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "a3f4abb316",
-      "title": "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
-      "link": "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
-      "pubDate": "Thu, 17 Dec 2026 05:02:48 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "4dcc4b7e64",
-      "title": "‘Window Between Us’ First Look: ‘Your Name’ Director Makoto Shinkai Unveils Next Anime Film",
-      "link": "https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176/",
-      "pubDate": "Thu, 17 Dec 2026 05:00:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "792a836ab2",
-      "title": "Tom Holland’s Fred Astaire Biopic Delayed Due to Script; ‘Everybody’s Still Working On It,’ Says Sony’s Tom Rothman",
-      "link": "https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
-      "pubDate": "Thu, 17 Dec 2026 04:21:55 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "858c6e6b37",
-      "title": "‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS",
-      "link": "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/",
-      "pubDate": "Thu, 17 Dec 2026 04:02:09 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "32ac2324d0",
-      "title": "Second ‘Narnia’ Trailer Sparks Backlash Over Meryl Streep’s Aslan",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990/",
-      "pubDate": "Thu, 17 Dec 2026 03:57:04 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "09ba026afa",
-      "title": "‘Survivor’: All 49 Winners Who Outwitted, Outplayed and Outlasted Their Competition",
-      "link": "https://www.hollywoodreporter.com/lists/survivor-all-winners-list/",
-      "pubDate": "Thu, 17 Dec 2026 03:54:57 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "a7a1abfd72",
-      "title": "‘Survivor’ Season 51 Finale Crowns First Open Era Winner After Historic Fire-Making Showdown",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-winner-1236778848/",
-      "pubDate": "Thu, 17 Dec 2026 03:42:37 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "c45bad750f",
-      "title": "‘Survivor’ Season 51 Crowns Winner On CBS",
-      "link": "https://deadline.com/gallery/survivor-season-51-winner-cbs/",
-      "pubDate": "Thu, 17 Dec 2026 03:38:12 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "216bfa955f",
-      "title": "Book-To-Movie Adaptations Coming Out In 2027",
-      "link": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
-      "pubDate": "Thu, 17 Dec 2026 03:04:51 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
     },
     {
       "id": "0614d8f274",
       "title": "Javier Bardem’s ‘The Beloved’ and Cannes Winner ‘Minotaur’ to Bookend India’s Ajanta-Ellora Festival (EXCLUSIVE)",
       "link": "https://variety.com/2026/film/festivals/javier-bardem-beloved-india-ajanta-ellora-festival-1236976806/",
       "pubDate": "Thu, 17 Dec 2026 02:30:00 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "19af4d9114",
-      "title": "Clark Gable Set For His First Screen Role In 65 Years — Well, The AI Version Of Him",
-      "link": "https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/",
-      "pubDate": "Thu, 17 Dec 2026 02:26:47 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "fc8fb3e9f4",
-      "title": "‘The View’ Hosts Tell Charles Barkley He’s “Always Been Welcome” After He Calls Them “Bitter Women”: “I Think He’s Hilarious”",
-      "link": "https://deadline.com/2026/12/the-view-hosts-charles-barkley-always-welcome-1237252757/",
-      "pubDate": "Thu, 17 Dec 2026 02:24:16 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "63899df62a",
-      "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownership’",
-      "link": "https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/",
-      "pubDate": "Thu, 17 Dec 2026 02:22:58 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "f454cffc08",
-      "title": "How ‘Behemoth!’ Used Sound Design to Make Its Audiences Lean Forward — Watch",
-      "link": "https://www.indiewire.com/features/craft/behemoth-sound-mixing-craft-roundtables-1235237298/",
-      "pubDate": "Thu, 17 Dec 2026 02:15:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "8d0bdc3fdc",
-      "title": "Everything We Know About ‘The Housemaid’s Secret’ Film So Far",
-      "link": "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
-      "pubDate": "Thu, 17 Dec 2026 02:12:18 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "4320f64598",
-      "title": "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/",
-      "pubDate": "Thu, 17 Dec 2026 01:41:39 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "e3195c36e0",
-      "title": "Howard Stanton Ex, Former Movie Gaffer, Dies at 95",
-      "link": "https://variety.com/2026/film/news/howard-stanton-ex-dead-movie-gaffer-1236977200/",
-      "pubDate": "Thu, 17 Dec 2026 00:55:59 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "8d47bf970e",
-      "title": "Alan Cumming & ‘Romy & Michele 2’ Writer Agreed To Make Sandy “Gay Or Bi” In Sequel: “Sandy And I Have Both Blossomed”",
-      "link": "https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723/",
-      "pubDate": "Thu, 17 Dec 2026 00:53:30 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "1188a950db",
-      "title": "CAA Promotes 29 to Agent and Executive Roles",
-      "link": "https://variety.com/2026/film/news/caa-agent-executive-promotions-1236977332/",
-      "pubDate": "Thu, 17 Dec 2026 00:00:36 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
+      "source": "Variety Festivals",
+      "sourceId": "variety_fest",
+      "tab": "festivals"
     },
     {
       "id": "17f6346abd",
       "title": "Hollywood Is Trying to Bring Movies Back to LA. Why Is It Still Failing the Indie Filmmakers Who Never Left?",
       "link": "https://www.indiewire.com/features/interviews/los-angeles-film-permits-high-costs-indie-filmmakers-1235234639/",
       "pubDate": "Wed, 16 Dec 2026 23:45:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "ae121907d3",
-      "title": "‘Josephine’: Read The Screenplay That Turns A Filmmaker’s Childhood Trauma Into A Coming-Of-Age Drama",
-      "link": "https://deadline.com/2026/12/josephine-script-read-the-screenplay-beth-de-araujo-1237252049/",
-      "pubDate": "Wed, 16 Dec 2026 23:30:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
+      "source": "IndieWire TV",
+      "sourceId": "indiewire_tv",
       "tab": "news"
     },
     {
@@ -520,126 +979,9 @@
       "title": "Umbau bei Sky: Zwei Sky-Sender raus, fünf RTL-Marken rein",
       "link": "https://www.dwdl.de/nachrichten/108998/umbau_bei_sky_zwei_skysender_raus_fuenf_rtlmarken_rein/",
       "pubDate": "Thu, 17 Dec 2026 00:01:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
+      "source": "DWDL Nachrichten",
+      "sourceId": "dwdl_nachrichten",
       "tab": "german"
-    },
-    {
-      "id": "d2a4b4ac7a",
-      "title": "‘Behemoth!’ Tony & John Gilroy On Tapping Into Pedro Pascal’s Vulnerability & Charm To Play A World-Class Cellist — The Process",
-      "link": "https://deadline.com/video/behemoth-interview-tony-gilroy-john-gil-roy-pedro-pascal/",
-      "pubDate": "Wed, 16 Dec 2026 23:00:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "93246a6307",
-      "title": "Michael McKean Cast In Fox Series ‘Katie Greaves’",
-      "link": "https://deadline.com/2026/12/michael-mckean-cast-fox-series-katie-greaves-1237252647/",
-      "pubDate": "Wed, 16 Dec 2026 22:48:12 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "b3c18d7953",
-      "title": "Former CNN And MS Now Anchor Ana Cabrera Joins Tegna’s Denver NBC Affiliate KUSA-TV",
-      "link": "https://deadline.com/2026/12/former-cnn-ms-now-anchor-ana-cabrera-joins-tegna-denver-kusa-1237252585/",
-      "pubDate": "Wed, 16 Dec 2026 22:35:54 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "1447c0684b",
-      "title": "‘Cobra Kai’ Creators To Adapt Grady Hendrix Novella ‘BadAsstronauts’; Josh Heald Also Will Direct",
-      "link": "https://deadline.com/2026/12/cobra-kai-creators-badasstronauts-grady-hendrix-paramount-1237252593/",
-      "pubDate": "Wed, 16 Dec 2026 22:31:25 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "0adeeab890",
-      "title": "Palm Springs Film Awards Honorees: ‘Possible Love’ Star Jeon Do-yeon Set For Desert Palm Achievement Prize",
-      "link": "https://deadline.com/2026/12/palm-springs-film-awards-2027-list-1237206429/",
-      "pubDate": "Wed, 16 Dec 2026 22:08:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "1291ff2901",
-      "title": "Michael McKean Joins Edie Falco in Fox Legal Drama ‘Katie Greaves’",
-      "link": "https://variety.com/2026/tv/news/michael-mckean-edie-falco-fox-katie-greaves-1236977087/",
-      "pubDate": "Wed, 16 Dec 2026 22:00:00 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "9e7ba7076e",
-      "title": "Michael McKean Boards Fox Drama ‘Katie Greaves’ for 2027-28 Season",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/michael-mckean-fox-drama-katie-greaves-1236778657/",
-      "pubDate": "Wed, 16 Dec 2026 22:00:00 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "f758475bd3",
-      "title": "Show Me The ‘ER’ Money: Michael Crichton Estate Now Goes After Warner Bros For Profits From Iconic Medical Drama",
-      "link": "https://deadline.com/2026/12/warner-bros-sued-er-critchton-estate-1237252587/",
-      "pubDate": "Wed, 16 Dec 2026 21:59:12 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "9e0291eda6",
-      "title": "Black List Fairy Tale Script ‘The Spare’ Lands at Amazon MGM with Jamie Babbit to Direct (Exclusive)",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/black-list-script-the-spare-lands-at-amazon-mgm-1236778770/",
-      "pubDate": "Wed, 16 Dec 2026 21:49:42 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "92841c843a",
-      "title": "Crichton Estate Sues for Millions in ‘ER’ Profits, Widening Battle With Warner Bros.",
-      "link": "https://variety.com/2026/tv/news/crichton-estate-er-profits-lawsuit-1236977164/",
-      "pubDate": "Wed, 16 Dec 2026 21:41:34 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "a366efd9e2",
-      "title": "HBO’s ‘Harry Potter’ Enchants London With Magical World Premiere as Crowd Cheers for Paapa Essiedu’s Snape",
-      "link": "https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/",
-      "pubDate": "Wed, 16 Dec 2026 21:31:42 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "54dd3bcffe",
-      "title": "Why Even Indie Theaters Are Warming to Disney’s Infinity Vision",
-      "link": "https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/",
-      "pubDate": "Wed, 16 Dec 2026 21:30:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "d4b01951cd",
-      "title": "Netflix Greenlights Adaptation of Ana Huang’s Romance Novel ‘Twisted Love’",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/netflix-ana-huang-twisted-love-adaptation-1236778670/",
-      "pubDate": "Wed, 16 Dec 2026 21:26:34 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
     },
     {
       "id": "07d5525037",
@@ -648,78 +990,6 @@
       "pubDate": "Wed, 16 Dec 2026 21:01:34 +0000",
       "source": "IndieWire TV",
       "sourceId": "indiewire_tv",
-      "tab": "news"
-    },
-    {
-      "id": "1ce4a5b0d7",
-      "title": "Pixar Honored as PETA’s 2026 Company of the Year After ‘Hoppers,’ ‘Toy Story 5’ (Exclusive)",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/pixar-named-peta-2026-company-of-the-year-hoppers-toy-story-1236778607/",
-      "pubDate": "Wed, 16 Dec 2026 20:49:36 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "ee48e0503b",
-      "title": "Jimmy Kimmel Extends ABC Deal for One Year — With Budget Cuts",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/jimmy-kimmel-live-extends-abc-deal-with-budget-cuts-1236778701/",
-      "pubDate": "Wed, 16 Dec 2026 20:48:41 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "bb2a8ff7ac",
-      "title": "‘Behemoth!’: Read The Screenplay For Tony Gilroy’s Homage To Movie Scores And The Power Of Music And Memory",
-      "link": "https://deadline.com/2026/12/behemoth-script-read-the-screenplay-tony-gilroy-1237249735/",
-      "pubDate": "Wed, 16 Dec 2026 20:45:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "3511811b36",
-      "title": "The 50 Best Movies of 2026, According to IndieWire’s Critics Survey",
-      "link": "https://www.indiewire.com/lists/50-best-movies-of-2026-critics-survey/",
-      "pubDate": "Wed, 16 Dec 2026 20:43:15 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "413c720bbe",
-      "title": "Universal TV Alternative Studio Head Toby Gorman Departing in 2027",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/toby-gorman-leaving-universal-tv-alternative-studio-1236778686/",
-      "pubDate": "Wed, 16 Dec 2026 20:31:50 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "fc2b29bb31",
-      "title": "Jimmy Kimmel Finally Strikes New Deal With Disney",
-      "link": "https://deadline.com/2026/12/jimmy-kimmel-new-deal-disney-abc-1237252563/",
-      "pubDate": "Wed, 16 Dec 2026 20:30:09 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "7ae5168b4f",
-      "title": "Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut",
-      "link": "https://variety.com/2026/tv/news/jimmy-kimmel-renewed-disney-abc-2028-summer-hosts-1236977112/",
-      "pubDate": "Wed, 16 Dec 2026 20:28:29 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "e047e0e32c",
-      "title": "‘The Gilded Age’ Stars Morgan Spector and Carrie Coon Discuss Their Difficult Road Back Together Heading Into Finale",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-morgan-spector-carrie-coon-george-bertha-s4-1236778660/",
-      "pubDate": "Wed, 16 Dec 2026 20:06:13 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
       "tab": "news"
     },
     {
@@ -732,42 +1002,6 @@
       "tab": "awards"
     },
     {
-      "id": "f886df8feb",
-      "title": "Sebastian Stan, Craig Gillespie Tackling Volodymyr Zelenskyy Movie (Exclusive)",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/sebastian-stan-volodymyr-zelenskyy-movie-1236777875/",
-      "pubDate": "Wed, 16 Dec 2026 18:46:35 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "9d0d09a1ce",
-      "title": "‘South Park’ Fires ‘America,’ Reverts to Original Name  as “Part of Skydance’s $6B Cuts”",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/south-park-reverts-original-name-skydance-cuts-1236778575/",
-      "pubDate": "Wed, 16 Dec 2026 18:38:02 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "954eeeb973",
-      "title": "‘Landman’ Season 3 Drops First Look Ahead of 2027 Return",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/landman-season-3-2027-first-look-1236778347/",
-      "pubDate": "Wed, 16 Dec 2026 18:32:21 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "295cf8e883",
-      "title": "TV-Vermarkter schwächeln und ziehen Gesamtmarkt ins Minus",
-      "link": "https://www.dwdl.de/nachrichten/108993/tvvermarkter_schwaecheln_und_ziehen_gesamtmarkt_ins_minus/",
-      "pubDate": "Wed, 16 Dec 2026 19:25:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
       "id": "cce4d4faee",
       "title": "‘The Odyssey,’ ‘Michael’ and ‘I Play Rocky’ Among Artios Awards Film Nominees",
       "link": "https://variety.com/2026/artisans/awards/artios-awards-film-nominees-2027-full-list-1236976818/",
@@ -775,33 +1009,6 @@
       "source": "Variety Contenders",
       "sourceId": "variety_cont",
       "tab": "awards"
-    },
-    {
-      "id": "07dbda1b43",
-      "title": "Frederick Wiseman’s Complete Filmography to Be Streamed on Criterion Channel",
-      "link": "https://www.indiewire.com/news/general-news/frederick-wiseman-complete-works-distributed-janus-films-1235230945/",
-      "pubDate": "Wed, 16 Dec 2026 18:19:58 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "a99d212a8d",
-      "title": "Inside the First Feature Shot with Ray-Ban Meta Glasses, Which Have More in Common with Film Cameras Than You’d Think",
-      "link": "https://www.indiewire.com/features/interviews/first-date-new-york-meta-glasses-trailer-1235229617/",
-      "pubDate": "Wed, 16 Dec 2026 18:00:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "2200ef525f",
-      "title": "Formel 1: Waßer, Danner und Ebel schon 2027 nicht mehr dabei",
-      "link": "https://www.dwdl.de/nachrichten/108997/formel_1_wasser_danner_und_ebel_schon_2027_nicht_mehr_dabei/",
-      "pubDate": "Wed, 16 Dec 2026 18:48:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
     },
     {
       "id": "13a6e54b8a",
@@ -813,30 +1020,12 @@
       "tab": "awards"
     },
     {
-      "id": "bc2f35d8e6",
-      "title": "Forget ‘Avengers: Doomsday’ — Did Comic Book Movies Peak with ‘Catwoman’?",
-      "link": "https://www.indiewire.com/features/commentary/catwoman-halle-berry-better-than-avengers-doomsday-1235236655/",
-      "pubDate": "Wed, 16 Dec 2026 17:00:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
       "id": "102fc3c253",
       "title": "‘La Bola Negra’ and ‘The Debut’ Lead 2027 SCL Awards Nominations",
       "link": "https://www.indiewire.com/awards/results/the-odyssey-la-bola-negra-scl-awards-nominations-1235236875/",
       "pubDate": "Wed, 16 Dec 2026 17:00:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "95020812fc",
-      "title": "2027 Casting Awards Reveal Nominations for ‘Wild Horse Nine,’ ‘The Debut,’ ‘Club Kid’",
-      "link": "https://www.indiewire.com/awards/results/2027-artios-awards-nominations-casting-1235236840/",
-      "pubDate": "Wed, 16 Dec 2026 17:00:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
+      "source": "IndieWire TV",
+      "sourceId": "indiewire_tv",
       "tab": "news"
     },
     {
@@ -844,8 +1033,8 @@
       "title": "The Golden Globes Is Getting Its Own Restaurant Week in the Lead Up to 2027 Awards Show",
       "link": "https://www.indiewire.com/awards/industry/golden-globes-restaurant-week-2027-awards-1235236866/",
       "pubDate": "Wed, 16 Dec 2026 17:00:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
+      "source": "IndieWire TV",
+      "sourceId": "indiewire_tv",
       "tab": "news"
     },
     {
@@ -876,67 +1065,13 @@
       "tab": "awards"
     },
     {
-      "id": "f8f4f8eb8c",
-      "title": "MDR-Intendant warnt vor \"Axt an Grundpfeiler der Demokratie\"",
-      "link": "https://www.dwdl.de/nachrichten/108996/mdrintendant_warnt_vor_axt_an_grundpfeiler_der_demokratie/",
-      "pubDate": "Wed, 16 Dec 2026 17:55:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
-      "id": "f1078e552a",
-      "title": "NDR lässt Microdrama im \"Großstadtrevier\" produzieren",
-      "link": "https://www.dwdl.de/nachrichten/108995/ndr_laesst_microdrama_im_grossstadtrevier_produzieren/",
-      "pubDate": "Wed, 16 Dec 2026 17:23:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
-      "id": "e95b367ed5",
-      "title": "‘Dao’ Trailer: Alain Gomis’ West African Family Epic Is Already One of Next Year’s Most Acclaimed Movies",
-      "link": "https://www.indiewire.com/news/trailers/dao-trailer-alain-gomis-1235236599/",
-      "pubDate": "Wed, 16 Dec 2026 16:00:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "5a9d1682b2",
-      "title": "Who are the early Oscar and Bafta frontrunners in the director and screenplay categories?",
-      "link": "https://www.screendaily.com/features/who-are-the-early-oscar-and-bafta-frontrunners-in-the-director-and-screenplay-categories/5223453.article",
-      "pubDate": "Wed, 16 Dec 2026 14:58:00 GMT",
-      "source": "Screen Daily",
-      "sourceId": "screen_main",
-      "tab": "industry"
-    },
-    {
-      "id": "f8c8464b16",
-      "title": "Hallöchen! Johannes Hegemann und der Film des Jahres",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/108923/halloechen_johannes_hegemann_und_der_film_des_jahres/",
-      "pubDate": "Wed, 16 Dec 2026 13:37:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
-      "id": "f7058e6cc4",
-      "title": "Rotterdam Film Festival unveils 2027 competition lineup",
-      "link": "https://www.screendaily.com/news/rotterdam-film-festival-unveils-2027-competition-lineup/5223416.article",
-      "pubDate": "Wed, 16 Dec 2026 10:00:00 GMT",
-      "source": "Screen Daily",
-      "sourceId": "screen_main",
-      "tab": "industry"
-    },
-    {
-      "id": "dd84e94e89",
-      "title": "Gegen die Endzeitstimmung: Warum Bilderfest jetzt auf Fiction setzt",
-      "link": "https://www.dwdl.de/magazin/108908/gegen_die_endzeitstimmung_warum_bilderfest_jetzt_auf_fiction_setzt/",
-      "pubDate": "Wed, 16 Dec 2026 08:15:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
+      "id": "95020812fc",
+      "title": "2027 Casting Awards Reveal Nominations for ‘Wild Horse Nine,’ ‘The Debut,’ ‘Club Kid’",
+      "link": "https://www.indiewire.com/awards/results/2027-artios-awards-nominations-casting-1235236840/",
+      "pubDate": "Wed, 16 Dec 2026 17:00:00 +0000",
+      "source": "IndieWire Awards",
+      "sourceId": "indiewire_awards",
+      "tab": "awards"
     },
     {
       "id": "aff4b0e5d4",
@@ -954,15 +1089,6 @@
       "pubDate": "Tue, 15 Dec 2026 22:12:05 +0000",
       "source": "THR Awards",
       "sourceId": "thr_awards",
-      "tab": "awards"
-    },
-    {
-      "id": "989dd97e00",
-      "title": "Oscar Predictions: The State of the Race After Shortlists in All 24 Categories",
-      "link": "https://variety.com/lists/2027-oscars-predictions/",
-      "pubDate": "Tue, 15 Dec 2026 22:05:00 +0000",
-      "source": "Variety Contenders",
-      "sourceId": "variety_cont",
       "tab": "awards"
     },
     {
@@ -1047,21 +1173,12 @@
       "tab": "awards"
     },
     {
-      "id": "818ea3c3ba",
-      "title": "Eine Liga für sich: Dealmaker Fred Kogel trotzt der Flaute",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/108964/eine_liga_fuer_sich_dealmaker_fred_kogel_trotzt_der_flaute/",
-      "pubDate": "Tue, 15 Dec 2026 14:42:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
-      "id": "16ad10fb46",
-      "title": "Was aktuell auf Instagram und TikTok viral geht",
-      "link": "https://www.dwdl.de/magazin/105105/was_aktuell_auf_instagram_und_tiktok_viral_geht/",
-      "pubDate": "Tue, 15 Dec 2026 12:05:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
+      "id": "3a684bf849",
+      "title": "Weniger Personal, neue Plattformen: Gradls Plan für RTL News",
+      "link": "https://www.dwdl.de/interviews/108948/weniger_personal_neue_plattformen_gradls_plan_fuer_rtl_news/",
+      "pubDate": "Tue, 15 Dec 2026 10:00:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
       "tab": "german"
     },
     {
@@ -1072,15 +1189,6 @@
       "source": "IndieWire TV",
       "sourceId": "indiewire_tv",
       "tab": "news"
-    },
-    {
-      "id": "6f9744aa6b",
-      "title": "Warum sich die AfD bei der Kündigung der ÖRR-Verträge Zeit lässt",
-      "link": "https://www.dwdl.de/magazin/108953/warum_sich_die_afd_bei_der_kuendigung_der_oerrvertraege_zeit_laesst/",
-      "pubDate": "Tue, 15 Dec 2026 00:01:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
     },
     {
       "id": "0591ce8234",
@@ -1110,21 +1218,12 @@
       "tab": "awards"
     },
     {
-      "id": "1c284ba716",
-      "title": "How ‘Backrooms’ Production Designer Brought the Horror to Life Using Liminal Space, Yellow Wallpaper and a 30,000 Square Foot Soundstage",
-      "link": "https://www.hollywoodreporter.com/movies/movie-features/how-backrooms-production-design-horror-1236775214/",
-      "pubDate": "Mon, 14 Dec 2026 18:30:00 +0000",
-      "source": "THR Awards",
-      "sourceId": "thr_awards",
-      "tab": "awards"
-    },
-    {
-      "id": "3a6f4e9db1",
-      "title": "Wie Melika Foroutan und Edin Hasanović den \"Tatort\" verändern",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/108905/wie_melika_foroutan_und_edin_hasanovi_den_tatort_veraendern/",
-      "pubDate": "Mon, 14 Dec 2026 15:08:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
+      "id": "53a6c01c1d",
+      "title": "\"Die im Fernsehen machen ihr Ding, und wir machen Unseres\"",
+      "link": "https://www.dwdl.de/interviews/108404/die_im_fernsehen_machen_ihr_ding_und_wir_machen_unseres/",
+      "pubDate": "Mon, 14 Dec 2026 16:12:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
       "tab": "german"
     },
     {
@@ -1146,15 +1245,6 @@
       "tab": "festivals"
     },
     {
-      "id": "5c59e912a4",
-      "title": "Hartnäckiger Störenfried: Wie Fabian Köster politische Risse sichtbar macht",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/108901/hartnaeckiger_stoerenfried_wie_fabian_koester_politische_risse_sichtbar_macht/",
-      "pubDate": "Sun, 13 Dec 2026 09:42:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
       "id": "a6661c31ea",
       "title": "Cannes Winner ‘The Dreamed Adventure’ Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize",
       "link": "https://variety.com/2026/film/festivals/cannes-winner-dreamed-adventure-hainan-island-film-festival-1236973133/",
@@ -1173,15 +1263,6 @@
       "tab": "festivals"
     },
     {
-      "id": "f8c0efbc90",
-      "title": "Die überraschendste Newcomerin des Jahres: Barbara Schöneberger",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/108907/die_ueberraschendste_newcomerin_des_jahres_barbara_schoeneberger/",
-      "pubDate": "Sat, 12 Dec 2026 10:38:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
       "id": "50cd061027",
       "title": "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
       "link": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
@@ -1189,15 +1270,6 @@
       "source": "Variety Festivals",
       "sourceId": "variety_fest",
       "tab": "festivals"
-    },
-    {
-      "id": "054cf06a25",
-      "title": "Schulz vs. Botha – Wie das größte Box-Spektakel zum Desaster wurde",
-      "link": "https://www.dwdl.de/telegeschichten/108937/schulz_vs_botha__wie_das_groesste_boxspektakel_zum_desaster_wurde/",
-      "pubDate": "Sat, 12 Dec 2026 08:15:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
     },
     {
       "id": "3c1fb64248",
@@ -1254,55 +1326,10 @@
       "tab": "news"
     },
     {
-      "id": "ed62374499",
-      "title": "NBC100: The Live Celebration — The Best, Worst, and Weirdest Moments",
-      "link": "https://www.indiewire.com/criticism/shows/nbc-100-special-best-worst-live-celebration-1235235230/",
-      "pubDate": "Fri, 11 Dec 2026 13:54:24 +0000",
-      "source": "IndieWire TV",
-      "sourceId": "indiewire_tv",
-      "tab": "news"
-    },
-    {
-      "id": "893cb70013",
-      "title": "Mit Flow gegen den Strom: Rüdiger Wolf, der Weitsichtige",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/108930/mit_flow_gegen_den_strom_ruediger_wolf_der_weitsichtige/",
-      "pubDate": "Fri, 11 Dec 2026 11:06:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
-      "id": "646926bd6e",
-      "title": "‘Grand Theft Auto VI’ Breaks the Game Awards’ All-Time Record With Game of the Year Victory",
-      "link": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
-      "pubDate": "Fri, 11 Dec 2026 04:11:10 +0000",
-      "source": "Variety Contenders",
-      "sourceId": "variety_cont",
-      "tab": "awards"
-    },
-    {
-      "id": "4715ea1c6d",
-      "title": "The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)",
-      "link": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
-      "pubDate": "Thu, 10 Dec 2026 23:30:00 +0000",
-      "source": "Variety Contenders",
-      "sourceId": "variety_cont",
-      "tab": "awards"
-    },
-    {
       "id": "fe1d690a08",
       "title": "‘Dune: Part Three’ Oscar Hopes Decline Beyond the Crafts — What About Denis Villeneuve and Zendaya?",
       "link": "https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-predictions-denis-villeneuve-zendaya-1235235556/",
       "pubDate": "Thu, 10 Dec 2026 21:30:00 +0000",
-      "source": "IndieWire Awards",
-      "sourceId": "indiewire_awards",
-      "tab": "awards"
-    },
-    {
-      "id": "bcc3bac2ed",
-      "title": "How Screenwriter Ed Solomon Found His Ideal Collaborator in Steven Soderbergh",
-      "link": "https://www.indiewire.com/awards/consider-this/ed-solomon-christophers-script-collaborating-soderbergh-1235234340/",
-      "pubDate": "Thu, 10 Dec 2026 20:30:00 +0000",
       "source": "IndieWire Awards",
       "sourceId": "indiewire_awards",
       "tab": "awards"
@@ -1317,66 +1344,12 @@
       "tab": "festivals"
     },
     {
-      "id": "00db381f55",
-      "title": "The Best Film and Television Scores of 2026",
-      "link": "https://www.indiewire.com/lists/best-movie-tv-scores-2026/",
-      "pubDate": "Thu, 10 Dec 2026 19:00:00 +0000",
-      "source": "IndieWire TV",
-      "sourceId": "indiewire_tv",
-      "tab": "news"
-    },
-    {
-      "id": "138335a5e9",
-      "title": "Laura Poitras and Rachel Lauren Mueller’s ICE Documentary Short ‘They’re Here’ Isn’t a Horror Movie, but It Was Made to Feel Like One",
-      "link": "https://www.indiewire.com/awards/consider-this/laura-poitras-ice-short-theyre-here-horror-movie-1235235254/",
-      "pubDate": "Thu, 10 Dec 2026 18:00:00 +0000",
-      "source": "IndieWire Awards",
-      "sourceId": "indiewire_awards",
-      "tab": "awards"
-    },
-    {
-      "id": "0bc6f0a319",
-      "title": "Eun-Ky Park bei Disney: Keine Angst vor dem Risiko",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/108903/eunky_park_bei_disney_keine_angst_vor_dem_risiko/",
-      "pubDate": "Thu, 10 Dec 2026 16:05:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
-      "id": "5f8db52cc2",
-      "title": "Understanding Diversity on TV in the Streaming Age Has Never Been More Complex",
-      "link": "https://www.indiewire.com/news/general-news/understanding-diversity-tv-streaming-age-more-complex-ucla-1235234481/",
-      "pubDate": "Thu, 10 Dec 2026 11:00:00 +0000",
-      "source": "IndieWire TV",
-      "sourceId": "indiewire_tv",
-      "tab": "news"
-    },
-    {
-      "id": "e0203f6e14",
-      "title": "Mit Klopp und Kompetenz: Johannes B. Kerner in Bestform",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/108897/mit_klopp_und_kompetenz_johannes_b_kerner_in_bestform/",
-      "pubDate": "Wed, 09 Dec 2026 16:20:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
-      "id": "53c3041371",
-      "title": "Diese Gründer wollen eine Hochkant-Serie für 30.000 Euro liefern",
-      "link": "https://www.dwdl.de/magazin/108892/diese_gruender_wollen_eine_hochkantserie_fuer_30000_euro_liefern/",
-      "pubDate": "Wed, 09 Dec 2026 14:35:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
-      "id": "dbd4da555c",
-      "title": "Nach Wahl-Beben: Was wird aus dem MDR in Sachsen-Anhalt?",
-      "link": "https://www.dwdl.de/magazin/108900/nach_wahlbeben_was_wird_aus_dem_mdr_in_sachsenanhalt/",
-      "pubDate": "Wed, 09 Dec 2026 12:00:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
+      "id": "89910a08ee",
+      "title": "\"Nutzer werden sich an mehr Werbung im Streaming gewöhnen\"",
+      "link": "https://www.dwdl.de/interviews/108884/nutzer_werden_sich_an_mehr_werbung_im_streaming_gewoehnen/",
+      "pubDate": "Thu, 10 Dec 2026 08:10:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
       "tab": "german"
     },
     {
@@ -1387,6 +1360,15 @@
       "source": "Variety Festivals",
       "sourceId": "variety_fest",
       "tab": "festivals"
+    },
+    {
+      "id": "821c9e008e",
+      "title": "\"Wir bleiben!\": Steinbusch über Hürth, Rebranding und Reality",
+      "link": "https://www.dwdl.de/interviews/108888/wir_bleiben_steinbusch_ueber_huerth_rebranding_und_reality/",
+      "pubDate": "Wed, 09 Dec 2026 09:25:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
     },
     {
       "id": "54c3195d6d",
@@ -1405,6 +1387,105 @@
       "source": "Variety Festivals",
       "sourceId": "variety_fest",
       "tab": "festivals"
+    },
+    {
+      "id": "b14ad49860",
+      "title": "\"Es tut mir nicht gut, auf zwei Hochzeiten zu tanzen\"",
+      "link": "https://www.dwdl.de/interviews/108856/es_tut_mir_nicht_gut_auf_zwei_hochzeiten_zu_tanzen/",
+      "pubDate": "Mon, 07 Dec 2026 08:11:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "9949d99461",
+      "title": "\"Mal ehrlich: Wer will abends noch die Börsenkurse sehen?\"",
+      "link": "https://www.dwdl.de/interviews/108826/mal_ehrlich_wer_will_abends_noch_die_boersenkurse_sehen/",
+      "pubDate": "Fri, 04 Dec 2026 09:10:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "4b3b28578c",
+      "title": "\"Die Essenz meines beruflichen Glücks\": Schöneberger über barba radio",
+      "link": "https://www.dwdl.de/interviews/108711/die_essenz_meines_beruflichen_gluecks_schoeneberger_ueber_barba_radio/",
+      "pubDate": "Fri, 27 Nov 2026 08:00:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "65a82b7015",
+      "title": "Khesrau Behroz: \"Podcast ist nicht der Steigbügel ins Filmbusiness\"",
+      "link": "https://www.dwdl.de/interviews/108713/khesrau_behroz_podcast_ist_nicht_der_steigbuegel_ins_filmbusiness/",
+      "pubDate": "Thu, 26 Nov 2026 15:10:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "d6ee0e4261",
+      "title": "\"Wir beobachten eher das Gegenteil einer Übersättigung\"",
+      "link": "https://www.dwdl.de/interviews/108686/wir_beobachten_eher_das_gegenteil_einer_uebersaettigung/",
+      "pubDate": "Wed, 25 Nov 2026 14:50:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "a7a654f512",
+      "title": "\"Was macht RTL denn jetzt?\": Markus Küttner über \"Virgin Island\"",
+      "link": "https://www.dwdl.de/interviews/108688/was_macht_rtl_denn_jetzt_markus_kuettner_ueber_virgin_island/",
+      "pubDate": "Wed, 25 Nov 2026 09:00:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "706d1a6955",
+      "title": "Hans Sigl: \"Radio ist nach wie vor meine Leidenschaft\"",
+      "link": "https://www.dwdl.de/interviews/108670/hans_sigl_radio_ist_nach_wie_vor_meine_leidenschaft/",
+      "pubDate": "Tue, 24 Nov 2026 13:30:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "58e4af36dd",
+      "title": "\"Unser Podcast lebt auch davon, dass keine Kamera dabei ist\"",
+      "link": "https://www.dwdl.de/interviews/108672/unser_podcast_lebt_auch_davon_dass_keine_kamera_dabei_ist/",
+      "pubDate": "Mon, 23 Nov 2026 16:02:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "fbe81b64a4",
+      "title": "\"Wir arbeiten daran, die Zahl unserer Marken zu reduzieren\"",
+      "link": "https://www.dwdl.de/interviews/108602/wir_arbeiten_daran_die_zahl_unserer_marken_zu_reduzieren/",
+      "pubDate": "Wed, 18 Nov 2026 06:00:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "b2d44bf5b2",
+      "title": "Journalismus-Gipfel: \"Verdammt nochmal: Wir müssen erklären!\"",
+      "link": "https://www.dwdl.de/interviews/108473/journalismusgipfel_verdammt_nochmal_wir_muessen_erklaeren/",
+      "pubDate": "Mon, 09 Nov 2026 11:00:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
+    },
+    {
+      "id": "3ab105d547",
+      "title": "\"Wenn ich mich beim Weinen filme, ist das Teil meines Jobs\"",
+      "link": "https://www.dwdl.de/interviews/108400/wenn_ich_mich_beim_weinen_filme_ist_das_teil_meines_jobs/",
+      "pubDate": "Tue, 03 Nov 2026 10:33:00 +0100",
+      "source": "DWDL Interviews",
+      "sourceId": "dwdl_interviews",
+      "tab": "german"
     },
     {
       "id": "e6b1740757",
