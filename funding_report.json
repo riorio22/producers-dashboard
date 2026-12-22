@@ -1,32 +1,8 @@
 {
-  "checked_at": "2026-12-21T14:19:48.345679+00:00",
-  "skipped": false,
-  "last_full_check": "2026-12-21T14:19:48.345685+00:00",
-  "total_checked": 8,
-  "changed_count": 4,
-  "error_count": 0,
-  "changed_pages": [
-    {
-      "institution": "FFA",
-      "label": "Einreich- & Sitzungstermine 2026",
-      "url": "https://www.ffa.de/einreich-sitzungstermine.html"
-    },
-    {
-      "institution": "FFF Bayern",
-      "label": "Stoffentwicklung",
-      "url": "https://www.fff-bayern.de/foerderbereiche/stoffentwicklung/"
-    },
-    {
-      "institution": "FFF Bayern",
-      "label": "Produktion Kinofilm",
-      "url": "https://www.fff-bayern.de/foerderbereiche/produktion-kinofilm/"
-    },
-    {
-      "institution": "Medienboard BB",
-      "label": "Förderung Film",
-      "url": "https://www.medienboard.de/foerderung/film"
-    }
-  ],
-  "errors": [],
-  "all_ok": false
+  "checked_at": "2026-12-22T13:31:43.459824+00:00",
+  "skipped": true,
+  "last_full_check": "2026-12-21T14:19:48.345092+00:00",
+  "changed_count": 0,
+  "changed_pages": [],
+  "all_ok": true
 }
