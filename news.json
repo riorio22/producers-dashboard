@@ -1,14 +1,491 @@
 {
-  "fetched_at": "2026-12-24T13:17:21.014586+00:00",
-  "count": 187,
+  "fetched_at": "2026-12-25T13:06:57.148099+00:00",
+  "count": 170,
   "articles": [
     {
-      "id": "c087d130e7",
-      "title": "Russell Brand’s Production Company Threatened With Closure",
-      "link": "https://variety.com/2026/tv/global/russell-brand-production-company-closure-1236984214/",
-      "pubDate": "Thu, 24 Dec 2026 13:04:10 +0000",
+      "id": "3df4a3e26f",
+      "title": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
+      "link": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
+      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
       "source": "Variety TV",
       "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "0c5964aba7",
+      "title": "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
+      "link": "https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
+      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "a3bfa56534",
+      "title": "‘The Other Bennet Sister’ Christmas Special Review: A True Treat, Just in Time for the Holidays",
+      "link": "https://www.indiewire.com/criticism/shows/the-other-bennet-sister-christmas-special-review-3-episodes-1235237834/",
+      "pubDate": "Fri, 25 Dec 2026 13:00:00 +0000",
+      "source": "IndieWire TV",
+      "sourceId": "indiewire_tv",
+      "tab": "news"
+    },
+    {
+      "id": "16ad10fb46",
+      "title": "Was aktuell auf Instagram und TikTok viral geht",
+      "link": "https://www.dwdl.de/magazin/105105/was_aktuell_auf_instagram_und_tiktok_viral_geht/",
+      "pubDate": "Fri, 25 Dec 2026 12:16:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "828266e6e5",
+      "title": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
+      "link": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/",
+      "pubDate": "Fri, 25 Dec 2026 11:00:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "a31162af52",
+      "title": "2027 UK-Ireland cinema release dates: latest updates",
+      "link": "https://www.screendaily.com/news/2027-uk-ireland-cinema-release-dates-latest-updates/5223666.article",
+      "pubDate": "Fri, 25 Dec 2026 09:21:00 GMT",
+      "source": "Screen Daily",
+      "sourceId": "screen_main",
+      "tab": "industry"
+    },
+    {
+      "id": "1f5f24cfd2",
+      "title": "2027 film festivals and markets calendar: latest dates",
+      "link": "https://www.screendaily.com/news/2027-film-festivals-and-markets-calendar-latest-dates/5223287.article",
+      "pubDate": "Fri, 25 Dec 2026 09:21:00 GMT",
+      "source": "Screen Daily",
+      "sourceId": "screen_main",
+      "tab": "industry"
+    },
+    {
+      "id": "e1737d5558",
+      "title": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
+      "pubDate": "Fri, 25 Dec 2026 09:00:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "1e534c8974",
+      "title": "Gelingt Netflix im Jahresendspurt der Turnaround?",
+      "link": "https://www.dwdl.de/industry/109072/gelingt_netflix_im_jahresendspurt_der_turnaround/",
+      "pubDate": "Fri, 25 Dec 2026 10:00:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "af07ca1beb",
+      "title": "\"Weihnachtsmann & Co. KG\" beschert Super RTL zweistellige Werte",
+      "link": "https://www.dwdl.de/zahlenzentrale/109082/weihnachtsmann__co_kg_beschert_super_rtl_zweistellige_werte/",
+      "pubDate": "Fri, 25 Dec 2026 09:41:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "9314eaafb1",
+      "title": "Klassiker bei ARD und ZDF stark, aber Horst Lichter schwächelt",
+      "link": "https://www.dwdl.de/zahlenzentrale/109081/klassiker_bei_ard_und_zdf_stark_aber_horst_lichter_schwaechelt/",
+      "pubDate": "Fri, 25 Dec 2026 09:23:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "b80b24524a",
+      "title": "\"Kevin\" sei Dank: Sat.1 stellt an Heiligabend alle in den Schatten",
+      "link": "https://www.dwdl.de/zahlenzentrale/109080/kevin_sei_dank_sat1_stellt_an_heiligabend_alle_in_den_schatten/",
+      "pubDate": "Fri, 25 Dec 2026 08:50:00 +0100",
+      "source": "DWDL",
+      "sourceId": "dwdl_all",
+      "tab": "german"
+    },
+    {
+      "id": "a43c775258",
+      "title": "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
+      "link": "https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
+      "pubDate": "Fri, 25 Dec 2026 06:14:40 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "2a39a940b7",
+      "title": "When and Where to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Reboot",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
+      "pubDate": "Fri, 25 Dec 2026 02:56:45 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "f836da0b4b",
+      "title": "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: “You Feel Protected”",
+      "link": "https://deadline.com/2026/12/brittany-snow-prefers-filming-intimate-scenes-women-1237258460/",
+      "pubDate": "Fri, 25 Dec 2026 01:37:09 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "0020567b88",
+      "title": "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”",
+      "link": "https://deadline.com/2026/12/artificial-ike-barinholtz-elon-musk-portrayal-not-impression-1237258457/",
+      "pubDate": "Fri, 25 Dec 2026 01:08:00 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "8e698f6288",
+      "title": "The Most Influential Movies Of The 21st Century — So Far",
+      "link": "https://deadline.com/lists/most-influential-movies-21st-century/",
+      "pubDate": "Fri, 25 Dec 2026 00:12:45 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "2dbf5085a7",
+      "title": "Film & TV-Themed Yule Logs: Where To Watch & How To Stream Them",
+      "link": "https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/",
+      "pubDate": "Thu, 24 Dec 2026 23:27:05 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "7561b7a272",
+      "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
+      "link": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/",
+      "pubDate": "Thu, 24 Dec 2026 23:00:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "a27fac3604",
+      "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/",
+      "pubDate": "Thu, 24 Dec 2026 23:00:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "7866132821",
+      "title": "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview",
+      "link": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/",
+      "pubDate": "Thu, 24 Dec 2026 23:00:00 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "c79fa817dc",
+      "title": "‘Emily In Paris’ Stars Lily Collins & Ashley Park Discuss “Delicious” Cameos In Show’s Final Season: “It Felt Like A Breath Of Fresh Air”",
+      "link": "https://deadline.com/2026/12/emily-in-paris-season-6-cameos-wallace-shawn-ken-jeong-1237257695/",
+      "pubDate": "Thu, 24 Dec 2026 23:00:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "07a5a4ae0c",
+      "title": "The Top Late-Night Moments Of 2026",
+      "link": "https://deadline.com/2026/12/best-late-night-tv-moments-2026-1237254677/",
+      "pubDate": "Thu, 24 Dec 2026 22:30:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "66504258e9",
+      "title": "TV Show Book Adaptations Arriving In 2027",
+      "link": "https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246/",
+      "pubDate": "Thu, 24 Dec 2026 21:45:30 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "216bfa955f",
+      "title": "Book-To-Movie Adaptations Coming Out In 2027",
+      "link": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
+      "pubDate": "Thu, 24 Dec 2026 21:45:21 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "ccf7b60d39",
+      "title": "‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With ‘Mrs. Dalloway’",
+      "link": "https://www.indiewire.com/awards/consider-this/clarissa-interview-arie-chuko-esiri-nigeria-mrs-dalloway-1235239402/",
+      "pubDate": "Thu, 24 Dec 2026 21:30:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "c0194e7657",
+      "title": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/",
+      "pubDate": "Thu, 24 Dec 2026 21:27:35 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "61fa455767",
+      "title": "‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s “Difficult” New Romance & Bids Adieu To French Soap Series",
+      "link": "https://deadline.com/2026/12/emily-in-paris-season-6-darren-star-interview-ending-1237257728/",
+      "pubDate": "Thu, 24 Dec 2026 21:00:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "cc9d3fa14a",
+      "title": "Curry Barker’s ‘Anything But Ghosts’ Trailer Becomes Focus Features’ Biggest Debut Of All Time",
+      "link": "https://deadline.com/2026/12/curry-barker-anything-but-ghosts-trailer-record-1237258265/",
+      "pubDate": "Thu, 24 Dec 2026 20:58:52 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "ae87d36dfa",
+      "title": "Gemma Chan On The “Very Relevant” ‘Josephine’, ‘Hello & Paris’ & Thoughts On The ‘Crazy Rich Asians’ Series",
+      "link": "https://deadline.com/2026/12/gemma-chan-interview-josephine-crazy-rich-asians-update-1237256115/",
+      "pubDate": "Thu, 24 Dec 2026 20:30:00 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "0e745442d7",
+      "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/",
+      "pubDate": "Thu, 24 Dec 2026 20:15:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "9146a44cb5",
+      "title": "Pass The Clicker, Hold My Beverage: Deadline’s Top 10 New TV Shows Of 2026",
+      "link": "https://deadline.com/2026/12/top-10-new-tv-shows-2026-1237257493/",
+      "pubDate": "Thu, 24 Dec 2026 20:13:56 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "9e283edc10",
+      "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
+      "link": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
+      "pubDate": "Thu, 24 Dec 2026 19:30:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "598fcac08b",
+      "title": "‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending”",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/emily-in-paris-end-darren-star-lucas-bravo-minnie-driver-1236783695/",
+      "pubDate": "Thu, 24 Dec 2026 18:45:38 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "964b553436",
+      "title": "10 Movies That Flew Under The Radar In 2026",
+      "link": "https://deadline.com/gallery/10-movies-that-flew-under-the-radar-in-2026/",
+      "pubDate": "Thu, 24 Dec 2026 18:19:34 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "65bd9ca827",
+      "title": "Felicia Day’s ‘The Guild: Ren Faire’d’ Feature Film Brings Web Series Original Cast Back Together",
+      "link": "https://deadline.com/2026/12/felicia-day-the-guild-movie-1237258156/",
+      "pubDate": "Thu, 24 Dec 2026 18:03:53 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "e516e4f819",
+      "title": "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/the-studio-seth-rogen-evan-goldberg-madonna-biopic-season-2-1236783689/",
+      "pubDate": "Thu, 24 Dec 2026 18:03:16 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "a148452e72",
+      "title": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
+      "link": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/",
+      "pubDate": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "19f834d919",
+      "title": "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
+      "link": "https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/",
+      "pubDate": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "80e3da5e65",
+      "title": "‘The Traitors’ Season 5 Premiere & Ariana Grande ‘Eternal Sunshine’ Concert Film Get NBC Airings; ‘Reggie Dinkins’ Dates Season 2 Finale",
+      "link": "https://deadline.com/2026/12/the-traitors-s5-ariana-grande-concert-film-nbc-peacock-1237258135/",
+      "pubDate": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "64afca9a92",
+      "title": "‘The Gilded Age’ Courts Another Series Viewership High For Season 4 Finale",
+      "link": "https://deadline.com/2026/12/the-gilded-age-season-4-finale-viewership-hbo-1237258147/",
+      "pubDate": "Thu, 24 Dec 2026 17:44:59 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "4f1fb1f826",
+      "title": "Christina Ochoa Signs With Atlas Artists",
+      "link": "https://deadline.com/2026/12/christina-ochoa-atlas-artists-1237253174/",
+      "pubDate": "Thu, 24 Dec 2026 17:30:00 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "e0f0e8d454",
+      "title": "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery",
+      "link": "https://www.hollywoodreporter.com/movies/movie-features/quentin-tarantino-cliff-booth-novel-movie-biggest-mystery-1236781589/",
+      "pubDate": "Thu, 24 Dec 2026 17:15:00 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "cf221d7239",
+      "title": "Land Of The Undead: ‘Sugar’, ‘XO, Kitty’, ‘Brothers’, ‘Miniature Wife’, ‘Citadel’ & More Series Stealthily Canceled As More Streaming Shows Die Quiet Death",
+      "link": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/",
+      "pubDate": "Thu, 24 Dec 2026 17:00:00 +0000",
+      "source": "Deadline TV",
+      "sourceId": "deadline_tv",
+      "tab": "news"
+    },
+    {
+      "id": "dbfb94ac52",
+      "title": "26 Great Overlooked Indies from 2026",
+      "link": "https://www.indiewire.com/lists/best-indie-movies-overlooked-2026/",
+      "pubDate": "Thu, 24 Dec 2026 17:00:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "ce981c93de",
+      "title": "TV’s Yule Log Turns 60 This Christmas",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/tv-yule-log-60-christmas-1236783665/",
+      "pubDate": "Thu, 24 Dec 2026 16:46:25 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "0c32f09f57",
+      "title": "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
+      "link": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/",
+      "pubDate": "Thu, 24 Dec 2026 16:37:09 +0000",
+      "source": "THR TV",
+      "sourceId": "thr_tv",
+      "tab": "news"
+    },
+    {
+      "id": "af6c189b80",
+      "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+      "link": "https://variety.com/2026/film/news/king-review-1236984165/",
+      "pubDate": "Thu, 24 Dec 2026 16:33:50 +0000",
+      "source": "Variety",
+      "sourceId": "variety_film",
+      "tab": "news"
+    },
+    {
+      "id": "125f07ea59",
+      "title": "Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/",
+      "pubDate": "Thu, 24 Dec 2026 16:30:03 +0000",
+      "source": "THR",
+      "sourceId": "thr_film",
+      "tab": "news"
+    },
+    {
+      "id": "6cbee8100b",
+      "title": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal",
+      "link": "https://variety.com/2026/tv/news/charter-sues-la-lakers-sportsnet-tv-deal-1236984269/",
+      "pubDate": "Thu, 24 Dec 2026 16:19:54 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "bb18c502eb",
+      "title": "‘Mog’s Bad Thing’ Director Robin Shaw on Swerving CGI for Channel 4 Animated Adaptation: It’s All Hand-Painted and Hand-Drawn’",
+      "link": "https://variety.com/2026/tv/global/mogs-bad-thing-robin-shaw-hand-drawn-painted-1236982753/",
+      "pubDate": "Thu, 24 Dec 2026 16:15:00 +0000",
+      "source": "Variety TV",
+      "sourceId": "variety_tv",
+      "tab": "news"
+    },
+    {
+      "id": "9a13a31f57",
+      "title": "The Best Horror Movies of 2026",
+      "link": "https://www.indiewire.com/lists/best-horror-movies-of-2026-ranked/",
+      "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
+      "tab": "news"
+    },
+    {
+      "id": "cda60a63dd",
+      "title": "James Graham Explains How His Intimate Stage Play ‘Ink’ Became A “Punky And Loud” Danny Boyle Movie",
+      "link": "https://deadline.com/2026/12/ink-writer-james-graham-interview-1237235054/",
+      "pubDate": "Thu, 24 Dec 2026 14:45:00 +0000",
+      "source": "Deadline",
+      "sourceId": "deadline_film",
+      "tab": "news"
+    },
+    {
+      "id": "92e0e5d6ea",
+      "title": "Robert Eggers on ‘Werwulf,’ ‘Romeo and Juliet,’ and Why Focus Was ‘Very Courageous to Greenlight’ His Brutal New Movie",
+      "link": "https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/",
+      "pubDate": "Thu, 24 Dec 2026 14:00:00 +0000",
+      "source": "IndieWire",
+      "sourceId": "indiewire_film",
       "tab": "news"
     },
     {
@@ -16,15 +493,6 @@
       "title": "UK-Ireland box office preview: ‘Jumanji’, ‘Angry Birds’ challenge ‘Dunesday’ at Christmas",
       "link": "https://www.screendaily.com/news/uk-ireland-box-office-preview-jumanji-angry-birds-challenge-dunesday-at-christmas/5223676.article",
       "pubDate": "Thu, 24 Dec 2026 11:40:00 GMT",
-      "source": "Screen Daily",
-      "sourceId": "screen_main",
-      "tab": "industry"
-    },
-    {
-      "id": "a31162af52",
-      "title": "2027 UK-Ireland cinema release dates: latest updates",
-      "link": "https://www.screendaily.com/news/2027-uk-ireland-cinema-release-dates-latest-updates/5223666.article",
-      "pubDate": "Thu, 24 Dec 2026 10:30:00 GMT",
       "source": "Screen Daily",
       "sourceId": "screen_main",
       "tab": "industry"
@@ -75,15 +543,6 @@
       "tab": "german"
     },
     {
-      "id": "98fed901bc",
-      "title": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
-      "link": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/",
-      "pubDate": "Thu, 24 Dec 2026 05:18:54 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
       "id": "cb3c9d011b",
       "title": "‘Heated Rivalry’ Boss Promises the “Same Smutty Show” for Highly Anticipated Season 2",
       "link": "https://www.hollywoodreporter.com/tv/tv-news/heated-rivalry-season-two-first-look-same-smutty-show-1236783627/",
@@ -108,15 +567,6 @@
       "pubDate": "Thu, 24 Dec 2026 03:51:12 +0000",
       "source": "Variety",
       "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "ee95ef7620",
-      "title": "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”",
-      "link": "https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/",
-      "pubDate": "Thu, 24 Dec 2026 03:22:15 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
       "tab": "news"
     },
     {
@@ -183,57 +633,12 @@
       "tab": "news"
     },
     {
-      "id": "6569ac5f17",
-      "title": "Everything We Know About The Hulu Adaptation of ‘Count My Lies’ So Far",
-      "link": "https://deadline.com/feature/count-my-lies-adaptation-news-updates-1236783186/",
-      "pubDate": "Thu, 24 Dec 2026 00:47:31 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "d4a958d699",
-      "title": "‘Heated Rivalry’ Wraps ‘A Kingfisher Christmas’ Special Starring François Arnaud & Robbie G.K.",
-      "link": "https://deadline.com/2026/12/heated-rivalry-wraps-a-kingfisher-christmas-special-1237257716/",
-      "pubDate": "Thu, 24 Dec 2026 00:21:44 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "bf6cbaf4d4",
-      "title": "‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
-      "link": "https://deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735/",
-      "pubDate": "Thu, 24 Dec 2026 00:14:17 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
       "id": "af1d3ab824",
       "title": "Clint Eastwood: Embraced by Hollywood Even as He Rewrote Its Rules",
       "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-critics-appreciation-actor-director-1236783528/",
       "pubDate": "Wed, 23 Dec 2026 23:43:00 +0000",
       "source": "THR",
       "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "a4bc2cbbac",
-      "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
-      "link": "https://variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096/",
-      "pubDate": "Wed, 23 Dec 2026 23:00:00 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "623f6b0a64",
-      "title": "‘East Of Eden’ Showrunner Zoe Kazan & Composer Laura Karpman On Finding The Sound Of Steinbeck’s Family Saga – The Process",
-      "link": "https://deadline.com/video/east-of-eden-interview-zoe-kazan-laura-karpman/",
-      "pubDate": "Wed, 23 Dec 2026 23:00:00 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
       "tab": "news"
     },
     {
@@ -255,30 +660,12 @@
       "tab": "news"
     },
     {
-      "id": "34a4f6454c",
-      "title": "Why ‘Timberlake’ Didn’t Rescue Justin Timberlake’s Problematic Reputation",
-      "link": "https://variety.com/2026/music/columns/timberlake-finale-review-justin-timberlake-apple-tv-1236984074/",
-      "pubDate": "Wed, 23 Dec 2026 22:13:57 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
       "id": "ef2461e5bd",
       "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
       "link": "https://variety.com/2026/film/news/avengers-doomsday-directors-bad-reviews-deaths-kids-movie-1236984067/",
       "pubDate": "Wed, 23 Dec 2026 21:49:18 +0000",
       "source": "Variety",
       "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "50d77c5c53",
-      "title": "Meryl Streep Remembers Her ‘Bridges Of Madison County’ Co-Star & Director Clint Eastwood As “Singularly American Giant”",
-      "link": "https://deadline.com/2026/12/meryl-streep-clint-eastwood-tribute-bridges-of-madison-county-1237257618/",
-      "pubDate": "Wed, 23 Dec 2026 21:45:12 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
       "tab": "news"
     },
     {
@@ -309,15 +696,6 @@
       "tab": "news"
     },
     {
-      "id": "496a41ad94",
-      "title": "‘Cupertino’ Creators Michelle & Robert King Accuse Real-Life Tech Bros Of Stealing Plot Points From Their CBS Drama: “Find Your Own”",
-      "link": "https://deadline.com/2026/12/cupertino-creators-tech-bros-inteview-1237252754/",
-      "pubDate": "Wed, 23 Dec 2026 21:15:00 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
       "id": "65bd61fa7d",
       "title": "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
       "link": "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/",
@@ -333,15 +711,6 @@
       "pubDate": "Wed, 23 Dec 2026 20:52:21 +0000",
       "source": "THR",
       "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "c8bd411302",
-      "title": "The Night Clint Eastwood Saved The Oscars From Charlton Heston (Video)",
-      "link": "https://deadline.com/2026/12/clint-eastwood-saved-oscars-charlton-heston-video-1973-1237257553/",
-      "pubDate": "Wed, 23 Dec 2026 20:50:57 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
       "tab": "news"
     },
     {
@@ -363,48 +732,12 @@
       "tab": "news"
     },
     {
-      "id": "fa7191e28b",
-      "title": "Cannes Chief Thierry Frémaux Pays Tribute to Clint Eastwood: ‘His Body of Work Is Inseparable From His Presence, His Face, His Physicality’",
-      "link": "https://variety.com/2026/film/global/cannes-thierry-fremaux-remembers-clint-eastwood-1236984039/",
-      "pubDate": "Wed, 23 Dec 2026 20:19:45 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
       "id": "ddd8c463c3",
       "title": "‘Bouffons,’ Short Film From Shy Ranje and Arun Jaxon George, Begins Production",
       "link": "https://www.indiewire.com/news/general-news/bouffons-short-film-shy-ranje-arun-jaxon-george-1235239088/",
       "pubDate": "Wed, 23 Dec 2026 20:14:00 +0000",
       "source": "IndieWire",
       "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "855dcab51e",
-      "title": "Clint Eastwood’s Cause Of Death Confirmed",
-      "link": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
-      "pubDate": "Wed, 23 Dec 2026 20:06:40 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "eaf702b84d",
-      "title": "‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
-      "link": "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/",
-      "pubDate": "Wed, 23 Dec 2026 20:00:08 +0000",
-      "source": "Variety",
-      "sourceId": "variety_film",
-      "tab": "news"
-    },
-    {
-      "id": "ef72b433f8",
-      "title": "M. Night Shyamalan’s Next Movie Sets 2028 Release From Warner Bros. as Ryan Reynolds’ ‘Animal Friends’ Removed From Calendar",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/m-night-shyamalan-release-warner-bros-animal-friends-nasty-1236783254/",
-      "pubDate": "Wed, 23 Dec 2026 20:00:00 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
       "tab": "news"
     },
     {
@@ -417,15 +750,6 @@
       "tab": "news"
     },
     {
-      "id": "b751e5560a",
-      "title": "Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter",
-      "link": "https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/",
-      "pubDate": "Wed, 23 Dec 2026 19:40:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
       "id": "de91f4fb38",
       "title": "If I Had an Oscar Ballot 2027: A Child’s Courage, a Master’s Goodbye and the Year Mothers Ruled the Movies",
       "link": "https://variety.com/2026/film/awards/if-i-had-an-oscar-ballot-2027-josephine-andrew-garfield-1236983888/",
@@ -435,156 +759,12 @@
       "tab": "awards"
     },
     {
-      "id": "635ed61d02",
-      "title": "Jesse Eisenberg On Making His ‘Debut’, Becoming A Quintuple Showbiz Threat, And The Only Movie Sequel He Would Like To Do – The Actor’s Side",
-      "link": "https://deadline.com/video/jesse-eisenberg-career-interview-the-debut/",
-      "pubDate": "Wed, 23 Dec 2026 19:00:53 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "7bbdaaeadd",
-      "title": "‘Millennium’ Creator Chris Carter Pays Tribute to Lance Henriksen, Says His Reboot Script Had a ‘Minor, But Important Role’ for the Late Star",
-      "link": "https://variety.com/2026/tv/news/lance-henriksen-chris-carter-tribute-millennium-reboot-1236983312/",
-      "pubDate": "Wed, 23 Dec 2026 18:52:19 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "acd99a01a5",
-      "title": "‘Clarissa’: Read The Screenplay That Found A Sublime Home For Mrs. Dalloway In Nigeria",
-      "link": "https://deadline.com/2026/12/clarissa-script-read-the-screenplay-chuko-esiri-1237256012/",
-      "pubDate": "Wed, 23 Dec 2026 18:45:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "c1ba676ad0",
-      "title": "Leonardo DiCaprio Remembers His ‘J. Edgar’ Director Clint Eastwood: “A Legend And An Absolute Original”",
-      "link": "https://deadline.com/2026/12/leonardo-dicaprio-clint-eastwood-tribute-1237257479/",
-      "pubDate": "Wed, 23 Dec 2026 18:36:14 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
       "id": "27d4d21806",
       "title": "15 Clint Eastwood Classics That Define His Stardom on All Sides of the Camera",
       "link": "https://www.indiewire.com/lists/clint-eastwood-best-movies/",
       "pubDate": "Wed, 23 Dec 2026 18:23:42 +0000",
       "source": "IndieWire",
       "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "bd9f08e0b3",
-      "title": "Deadline’s Top 10 Animated Films Of 2026",
-      "link": "https://deadline.com/lists/top-10-animated-films-2026/",
-      "pubDate": "Wed, 23 Dec 2026 18:15:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "5c14df39e3",
-      "title": "‘Heated Rivalry’ Season 2 Will Be the ‘Same Smutty Show’ With ‘A Lot of Sex,’ Promises Creator",
-      "link": "https://variety.com/2026/tv/news/heated-rivalry-season-2-smutty-sex-1236983842/",
-      "pubDate": "Wed, 23 Dec 2026 18:02:18 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "af4630963e",
-      "title": "Spain Will Not Participate in Eurovision Song Contest 2027",
-      "link": "https://variety.com/2026/music/global/spain-eurovision-song-contest-2027-1236983764/",
-      "pubDate": "Wed, 23 Dec 2026 18:00:46 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "b48dcff9de",
-      "title": "‘The Legend Of Vox Machina’ Sets Release Date For Fifth & Final Season; First-Look Photos",
-      "link": "https://deadline.com/gallery/the-legend-of-vox-machina-season-5-release-date-photos/",
-      "pubDate": "Wed, 23 Dec 2026 17:51:58 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "fe4a5e7005",
-      "title": "For ‘Club Kid’s Jordan Firstman, Writing From The Heart Hurts “Like A Bad Ayahuasca Trip”",
-      "link": "https://deadline.com/2026/12/club-kid-jordan-firstman-interview-1237234877/",
-      "pubDate": "Wed, 23 Dec 2026 17:45:00 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "9bd8a9133e",
-      "title": "Francis Ford Coppola Brings ‘Megalopolis’ Back To Theaters For Alamo Drafthouse New Year’s Encore",
-      "link": "https://deadline.com/2026/12/francis-ford-coppola-megalopolis-alamo-drafthouse-new-years-1237257450/",
-      "pubDate": "Wed, 23 Dec 2026 17:40:50 +0000",
-      "source": "Deadline",
-      "sourceId": "deadline_film",
-      "tab": "news"
-    },
-    {
-      "id": "679e216caf",
-      "title": "Harold Perrineau Celebrates ‘From’ Getting Billions Of Views On Netflix; Teases “A Lot Of People Will Die” In Final Season",
-      "link": "https://deadline.com/2026/12/harold-perrineau-from-series-netflix-interview-1237246192/",
-      "pubDate": "Wed, 23 Dec 2026 17:30:00 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "2e78b1349b",
-      "title": "‘The Gilded Age’ Stars Weigh In on Season 4 Finale’s Biggest Moments",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-biggest-moments-interview-1236783217/",
-      "pubDate": "Wed, 23 Dec 2026 17:25:43 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "b864f94e40",
-      "title": "Clint Eastwood’s Film Philosophy Explained: “Bird Shot vs. Rifle”",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-philosophy-explained-1236783176/",
-      "pubDate": "Wed, 23 Dec 2026 17:25:00 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
-      "id": "36539b0311",
-      "title": "Paapa Essiedu and Janet McTeer Aren’t Emulating ‘Harry Potter’ Icons Alan Rickman, Maggie Smith — But They Are Paying Poignant Tributes",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-paapa-essiedu-snape-janet-mcteer-tv-series-hbo-1236778125/",
-      "pubDate": "Wed, 23 Dec 2026 17:23:55 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "9928ef7b7d",
-      "title": "Saying Goodbye to ‘Maxton Hall’: Harriet Herbig-Matten, Damian Hardung and the Creative Team on the Love Story That Broke the Language Barrier",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/maxton-hall-oral-history-cast-creators-series-end-1236746316/",
-      "pubDate": "Wed, 23 Dec 2026 17:15:00 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "aa9e62462b",
-      "title": "‘Nemesis’: Four Cast Members Leaving Ahead Of Season 2 Of Netflix Series Amid Budget Cuts",
-      "link": "https://deadline.com/2026/12/nemesis-cast-leaving-season-2-budget-cuts-gabrielle-dennis-1237256774/",
-      "pubDate": "Wed, 23 Dec 2026 17:00:00 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
       "tab": "news"
     },
     {
@@ -597,57 +777,12 @@
       "tab": "news"
     },
     {
-      "id": "1f5f24cfd2",
-      "title": "2027 film festivals and markets calendar: latest dates",
-      "link": "https://www.screendaily.com/news/2027-film-festivals-and-markets-calendar-latest-dates/5223287.article",
-      "pubDate": "Wed, 23 Dec 2026 16:30:00 GMT",
-      "source": "Screen Daily",
-      "sourceId": "screen_main",
-      "tab": "industry"
-    },
-    {
-      "id": "9c6bee7f90",
-      "title": "Theater Employee Who Re-Created the ‘Doomsday’ Post-Credits Scene Reveals Backstory of Viral Video (Exclusive)",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/backstory-funny-doomsday-post-credits-scene-interview-1236782649/",
-      "pubDate": "Wed, 23 Dec 2026 16:17:31 +0000",
-      "source": "THR",
-      "sourceId": "thr_film",
-      "tab": "news"
-    },
-    {
       "id": "91628ac7d9",
       "title": "The Most Important Details in ‘Cliff Booth’ Are the Ones You Can’t See",
       "link": "https://www.indiewire.com/features/craft/cliff-booth-set-decorator-jan-pascale-interview-1235236811/",
       "pubDate": "Wed, 23 Dec 2026 16:00:00 +0000",
       "source": "IndieWire",
       "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "11ed809651",
-      "title": "‘3 Body Problem’ Season 2 Trailer Reveals Massive Leap Forward In Time As San-Ti Endgame Begins",
-      "link": "https://deadline.com/2026/12/3-body-problem-season-2-trailer-photos-netflix-1237226524/",
-      "pubDate": "Wed, 23 Dec 2026 15:45:00 +0000",
-      "source": "Deadline TV",
-      "sourceId": "deadline_tv",
-      "tab": "news"
-    },
-    {
-      "id": "3e912f5c2c",
-      "title": "‘Nocturne’ Showrunners Break Down Jonah’s Secret Twin, Tragic Backstory and That Cliffhanger Ending",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/nocturne-finale-cliffhanger-showrunners-interview-apple-1236780943/",
-      "pubDate": "Wed, 23 Dec 2026 15:45:00 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
-      "tab": "news"
-    },
-    {
-      "id": "56b1b15a28",
-      "title": "‘3 Body Problem’ Season 2 Official Trailer Is Full of Sci-Fi Spectacle",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/3-body-problem-season-2-official-trailer-1236783087/",
-      "pubDate": "Wed, 23 Dec 2026 15:21:48 +0000",
-      "source": "THR TV",
-      "sourceId": "thr_tv",
       "tab": "news"
     },
     {
@@ -678,37 +813,10 @@
       "tab": "industry"
     },
     {
-      "id": "ea50fa6ba4",
-      "title": "Heidi Klum to Judge ‘Germany’s Got Talent’ for Netflix Europe",
-      "link": "https://variety.com/2026/tv/global/heidi-klum-germanys-got-talent-netflix-1236983686/",
-      "pubDate": "Wed, 23 Dec 2026 14:56:05 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
       "id": "b159703697",
       "title": "‘Anything but Ghosts’ Trailer: Curry Barker’s ‘Obsession’ Horror-Comedy Follow-Up Is Finally Revealed",
       "link": "https://www.indiewire.com/news/trailers/anything-but-ghosts-trailer-curry-barker-obsession-1235238469/",
       "pubDate": "Wed, 23 Dec 2026 14:36:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "017f2c9922",
-      "title": "The Best International TV Shows of 2026",
-      "link": "https://variety.com/lists/best-international-tv-shows-2026/",
-      "pubDate": "Wed, 23 Dec 2026 14:30:00 +0000",
-      "source": "Variety TV",
-      "sourceId": "variety_tv",
-      "tab": "news"
-    },
-    {
-      "id": "aada68c505",
-      "title": "With ‘Avengers: Doomsday’ and ‘Secret Wars,’ Marvel Studios Is Testing the Limits of Adapting Comic Books into Live-Action Cinema",
-      "link": "https://www.indiewire.com/news/analysis/avengers-doomsday-secret-wars-marvel-comic-book-problem-mcu-1235238837/",
-      "pubDate": "Wed, 23 Dec 2026 14:30:00 +0000",
       "source": "IndieWire",
       "sourceId": "indiewire_film",
       "tab": "news"
@@ -721,15 +829,6 @@
       "source": "DWDL",
       "sourceId": "dwdl_all",
       "tab": "german"
-    },
-    {
-      "id": "d7c5a95744",
-      "title": "Clint Eastwood: A Maverick Who Leveraged Stardom to Forge an Uncompromising Path as a Filmmaker",
-      "link": "https://www.indiewire.com/news/obituary/clint-eastwood-appreciation-icon-forged-uncompromising-path-1235238825/",
-      "pubDate": "Wed, 23 Dec 2026 12:30:00 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
     },
     {
       "id": "ceb15cc913",
@@ -795,60 +894,6 @@
       "tab": "news"
     },
     {
-      "id": "3e6847d213",
-      "title": "\"Bauer sucht Frau\" endet erfolgreich, Sat.1 wird durchgereicht",
-      "link": "https://www.dwdl.de/zahlenzentrale/109065/bauer_sucht_frau_endet_erfolgreich_sat1_wird_durchgereicht/",
-      "pubDate": "Wed, 23 Dec 2026 08:58:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
-      "id": "9739dd0ca1",
-      "title": "\"Charité\" steigert sich wieder - aber nicht auf alte Stärke",
-      "link": "https://www.dwdl.de/zahlenzentrale/109064/charit_steigert_sich_wieder__aber_nicht_auf_alte_staerke/",
-      "pubDate": "Wed, 23 Dec 2026 08:56:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
-      "id": "007531fa22",
-      "title": "Banijay Productions bringt sein erstes Microdrama an den Start",
-      "link": "https://www.dwdl.de/nachrichten/109063/banijay_productions_bringt_sein_erstes_microdrama_an_den_start/",
-      "pubDate": "Wed, 23 Dec 2026 08:30:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
-      "id": "d193ed8908",
-      "title": "TV-Flops 2026: Die größten Misserfolge des Jahres",
-      "link": "https://www.dwdl.de/magazin/109061/tvflops_2026_die_groessten_misserfolge_des_jahres/",
-      "pubDate": "Wed, 23 Dec 2026 08:08:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
-      "id": "38c04bf5fe",
-      "title": "Clint Eastwood Dies: Steven Spielberg, Arnold Schwarzenegger, James Gunn, and Viola Davis Honor Screen Legend",
-      "link": "https://www.indiewire.com/news/breaking-news/clint-eastwood-dies-steven-spielberg-arnold-schwarzenegger-viola-davis-reactions-1235238790/",
-      "pubDate": "Wed, 23 Dec 2026 03:19:42 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
-      "id": "e6bdd5efd6",
-      "title": "Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since COVID",
-      "link": "https://www.indiewire.com/news/box-office/domestic-box-office-surpasses-10-billion-since-2019-1235236396/",
-      "pubDate": "Wed, 23 Dec 2026 00:10:23 +0000",
-      "source": "IndieWire",
-      "sourceId": "indiewire_film",
-      "tab": "news"
-    },
-    {
       "id": "ab0567d029",
       "title": "‘Artificial’ Screenwriter Simon Rich on AI: ‘We Can’t Stop the Storm. The Storm’s Already Here’",
       "link": "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
@@ -894,60 +939,6 @@
       "tab": "news"
     },
     {
-      "id": "0b8e3a341e",
-      "title": "Weber-Verlinden wird alleiniger Geschäftsführer von TV Plus",
-      "link": "https://www.dwdl.de/nachrichten/109062/weberverlinden_wird_alleiniger_geschaeftsfuehrer_von_tv_plus/",
-      "pubDate": "Tue, 22 Dec 2026 14:41:00 +0100",
-      "source": "DWDL",
-      "sourceId": "dwdl_all",
-      "tab": "german"
-    },
-    {
-      "id": "875481b02d",
-      "title": "\"Maxton Hall\" startet schwächer, \"Westend Girl\" überzeugt",
-      "link": "https://www.dwdl.de/zahlenzentrale/109060/maxton_hall_startet_schwaecher_westend_girl_ueberzeugt/",
-      "pubDate": "Tue, 22 Dec 2026 14:13:00 +0100",
-      "source": "DWDL Nachrichten",
-      "sourceId": "dwdl_nachrichten",
-      "tab": "german"
-    },
-    {
-      "id": "ad9b006c7d",
-      "title": "\"Sommerhaus\" siegt, Münster-\"Tatort\" dank Streaming noch stärker",
-      "link": "https://www.dwdl.de/zahlenzentrale/109059/sommerhaus_siegt_muenstertatort_dank_streaming_noch_staerker/",
-      "pubDate": "Tue, 22 Dec 2026 13:10:00 +0100",
-      "source": "DWDL Nachrichten",
-      "sourceId": "dwdl_nachrichten",
-      "tab": "german"
-    },
-    {
-      "id": "d7563dd8b9",
-      "title": "Filmsender wedotv Movies setzt auf Verbreitung via Astra",
-      "link": "https://www.dwdl.de/nachrichten/109058/filmsender_wedotv_movies_setzt_auf_verbreitung_via_astra/",
-      "pubDate": "Tue, 22 Dec 2026 11:02:00 +0100",
-      "source": "DWDL Nachrichten",
-      "sourceId": "dwdl_nachrichten",
-      "tab": "german"
-    },
-    {
-      "id": "3d1f6f370b",
-      "title": "RTLzwei zeigt noch die verbliebenen \"Glücksrad\"-Folgen",
-      "link": "https://www.dwdl.de/nachrichten/109057/rtlzwei_zeigt_noch_die_verbliebenen_gluecksradfolgen/",
-      "pubDate": "Tue, 22 Dec 2026 10:30:00 +0100",
-      "source": "DWDL Nachrichten",
-      "sourceId": "dwdl_nachrichten",
-      "tab": "german"
-    },
-    {
-      "id": "e1464e2736",
-      "title": "TV- und Streaming-Hits: Die meistgesehenen Sendungen 2026",
-      "link": "https://www.dwdl.de/magazin/109039/tv_und_streaminghits_die_meistgesehenen_sendungen_2026/",
-      "pubDate": "Tue, 22 Dec 2026 07:59:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
       "id": "38af993e76",
       "title": "SAG Actor Awards Predictions 2027: ‘The Odyssey’ and ‘Widow’s Bay’ Lead Early Projections as Penélope Cruz Competes Against Herself",
       "link": "https://variety.com/lists/2027-sag-actor-awards-predictions/",
@@ -973,15 +964,6 @@
       "source": "IndieWire Awards",
       "sourceId": "indiewire_awards",
       "tab": "awards"
-    },
-    {
-      "id": "a1e996cc2b",
-      "title": "OLG erklärt Beschlagnahmung von \"Zeit\"-Material für rechtswidrig",
-      "link": "https://www.dwdl.de/nachrichten/109054/olg_erklaert_beschlagnahmung_von_zeitmaterial_fuer_rechtswidrig/",
-      "pubDate": "Mon, 21 Dec 2026 18:12:00 +0100",
-      "source": "DWDL Nachrichten",
-      "sourceId": "dwdl_nachrichten",
-      "tab": "german"
     },
     {
       "id": "d8f25c93c5",
@@ -1020,15 +1002,6 @@
       "tab": "awards"
     },
     {
-      "id": "5b6ebc9870",
-      "title": "Goldener Günter 2026: Das sind die Peinlichkeiten des Medienjahres",
-      "link": "https://www.dwdl.de/magazin/109042/goldener_guenter_2026_das_sind_die_peinlichkeiten_des_medienjahres/",
-      "pubDate": "Mon, 21 Dec 2026 08:13:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
       "id": "e40ddfcfa2",
       "title": "‘The Gilded Age’ Showrunners Break Down the Season 4 Finale: From George’s Confrontation to Marian’s Revelation",
       "link": "https://www.indiewire.com/features/interviews/gilded-age-season-4-finale-showrunners-ending-different-1235238012/",
@@ -1047,15 +1020,6 @@
       "tab": "awards"
     },
     {
-      "id": "892e8b749c",
-      "title": "Kai Pflaume, der Marathonläufer der deutschen Unterhaltung",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/109035/kai_pflaume_der_marathonlaeufer_der_deutschen_unterhaltung/",
-      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
       "id": "cf9effe2d5",
       "title": "Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’",
       "link": "https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/",
@@ -1072,24 +1036,6 @@
       "source": "THR Awards",
       "sourceId": "thr_awards",
       "tab": "awards"
-    },
-    {
-      "id": "dccfbc88ec",
-      "title": "Eindringlicher Erzähler: David Nawrath leuchtet den blinden Fleck aus",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/109028/eindringlicher_erzaehler_david_nawrath_leuchtet_den_blinden_fleck_aus/",
-      "pubDate": "Sat, 19 Dec 2026 10:35:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
-      "id": "0b39aeb450",
-      "title": "Vertical-Hype bei \"Berlin - Tag & Nacht\": Cliffhanger im Minutentakt",
-      "link": "https://www.dwdl.de/hauptstadtstudio/109021/verticalhype_bei_berlin__tag__nacht_cliffhanger_im_minutentakt/",
-      "pubDate": "Sat, 19 Dec 2026 10:33:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
     },
     {
       "id": "ff4956662b",
@@ -1155,24 +1101,6 @@
       "tab": "news"
     },
     {
-      "id": "2d018f940e",
-      "title": "Mehr Motsi wagen: Mit Energie und Wärme in neue Gefilde",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/109008/mehr_motsi_wagen_mit_energie_und_waerme_in_neue_gefilde/",
-      "pubDate": "Fri, 18 Dec 2026 12:47:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
-      "id": "16ad10fb46",
-      "title": "Was aktuell auf Instagram und TikTok viral geht",
-      "link": "https://www.dwdl.de/magazin/105105/was_aktuell_auf_instagram_und_tiktok_viral_geht/",
-      "pubDate": "Fri, 18 Dec 2026 09:14:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
       "id": "036c5415d9",
       "title": "Oscar Predictions: Best Picture — ‘The Odyssey’ Leads the Race as ‘You Can See Everything’ Dominates Critics and ‘Digger’ Gains Ground",
       "link": "https://variety.com/lists/2027-oscars-best-picture-predictions/",
@@ -1191,15 +1119,6 @@
       "tab": "awards"
     },
     {
-      "id": "639534453e",
-      "title": "Wie lief das Streaming-Jahr 2026 für RTL, Prime Video und Apple TV?",
-      "link": "https://www.dwdl.de/industry/109007/wie_lief_das_streamingjahr_2026_fuer_rtl_prime_video_und_apple_tv/",
-      "pubDate": "Fri, 18 Dec 2026 07:48:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
       "id": "989dd97e00",
       "title": "Oscar Predictions: ‘You Can See Everything,’ Christopher Nolan, John Malkovich and Julianne Moore Lead as Precursors Head Into Holiday Break",
       "link": "https://variety.com/lists/2027-oscars-predictions/",
@@ -1216,15 +1135,6 @@
       "source": "Variety Contenders",
       "sourceId": "variety_cont",
       "tab": "awards"
-    },
-    {
-      "id": "5b10d61763",
-      "title": "Wie die ARD ihre \"Charité\" wieder auf Kurs bringen will",
-      "link": "https://www.dwdl.de/magazin/108970/wie_die_ard_ihre_charit_wieder_auf_kurs_bringen_will_/",
-      "pubDate": "Fri, 18 Dec 2026 00:01:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
     },
     {
       "id": "673233e73c",
@@ -1254,15 +1164,6 @@
       "tab": "awards"
     },
     {
-      "id": "2700d0178d",
-      "title": "‘Quiztopia’ Review: Netflix’s Dystopian Thriller Mimics ‘Squid Game’ Without Matching It",
-      "link": "https://www.indiewire.com/criticism/shows/quiztopia-review-netflix-new-squid-game-japanese-series-1235236748/",
-      "pubDate": "Thu, 17 Dec 2026 17:30:00 +0000",
-      "source": "IndieWire TV",
-      "sourceId": "indiewire_tv",
-      "tab": "news"
-    },
-    {
       "id": "22197170a0",
       "title": "THR’s Directors Roundtable: Curry Barker, Denis Villeneuve and Olivia Wilde on Bond, Battles and Popcorn Buckets",
       "link": "https://www.hollywoodreporter.com/movies/movie-features/director-roundtable-curry-barker-denis-villeneuve-watch-1236777332/",
@@ -1270,15 +1171,6 @@
       "source": "THR Awards",
       "sourceId": "thr_awards",
       "tab": "awards"
-    },
-    {
-      "id": "740c68561e",
-      "title": "Nicole Agudo Berbel und die Kunst, Porzellan zu kitten",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/109005/nicole_agudo_berbel_und_die_kunst_porzellan_zu_kitten/",
-      "pubDate": "Thu, 17 Dec 2026 12:28:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
     },
     {
       "id": "0614d8f274",
@@ -1351,51 +1243,6 @@
       "source": "IndieWire Awards",
       "sourceId": "indiewire_awards",
       "tab": "awards"
-    },
-    {
-      "id": "f8c8464b16",
-      "title": "Hallöchen! Johannes Hegemann und der Film des Jahres",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/108923/halloechen_johannes_hegemann_und_der_film_des_jahres/",
-      "pubDate": "Wed, 16 Dec 2026 13:37:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
-      "id": "dd84e94e89",
-      "title": "Gegen die Endzeitstimmung: Warum Bilderfest jetzt auf Fiction setzt",
-      "link": "https://www.dwdl.de/magazin/108908/gegen_die_endzeitstimmung_warum_bilderfest_jetzt_auf_fiction_setzt/",
-      "pubDate": "Wed, 16 Dec 2026 08:15:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
-      "id": "afb74ac088",
-      "title": "The Oscar Shortlists Dig New Roads Through the Craft Race",
-      "link": "https://www.indiewire.com/awards/predictions/oscar-shortlists-digger-the-odyssey-wild-horse-nine-1235236692/",
-      "pubDate": "Tue, 15 Dec 2026 20:53:52 +0000",
-      "source": "IndieWire Awards",
-      "sourceId": "indiewire_awards",
-      "tab": "awards"
-    },
-    {
-      "id": "818ea3c3ba",
-      "title": "Eine Liga für sich: Dealmaker Fred Kogel trotzt der Flaute",
-      "link": "https://www.dwdl.de/bildschirmhelden2026/108964/eine_liga_fuer_sich_dealmaker_fred_kogel_trotzt_der_flaute/",
-      "pubDate": "Tue, 15 Dec 2026 14:42:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
-    },
-    {
-      "id": "6f9744aa6b",
-      "title": "Warum sich die AfD bei der Kündigung der ÖRR-Verträge Zeit lässt",
-      "link": "https://www.dwdl.de/magazin/108953/warum_sich_die_afd_bei_der_kuendigung_der_oerrvertraege_zeit_laesst/",
-      "pubDate": "Tue, 15 Dec 2026 00:01:00 +0100",
-      "source": "DWDL Magazin",
-      "sourceId": "dwdl_magazin",
-      "tab": "german"
     },
     {
       "id": "f4670bafc3",
